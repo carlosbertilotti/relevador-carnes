@@ -1,7 +1,7 @@
 {
-  "ultima_corrida": "2026-12-01",
-  "anterior": "2026-11-30",
-  "generado": "2026-12-01T12:02:36.215471+00:00",
+  "ultima_corrida": "2026-12-02",
+  "anterior": "2026-12-01",
+  "generado": "2026-12-02T12:02:49.313228+00:00",
   "carnicerias": [
     "Carrefour",
     "ChangoMás",
@@ -20,7 +20,7 @@
       "mejor_precio": 8486.9,
       "mejor_carniceria": "Vea",
       "promedio": 14624.67,
-      "variacion_pct": 1.2,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -67,8 +67,8 @@
     "asado": {
       "mejor_precio": 12789.38,
       "mejor_carniceria": "Vea",
-      "promedio": 27104.41,
-      "variacion_pct": -1.5,
+      "promedio": 27412.73,
+      "variacion_pct": 2.8,
       "precios": [
         {
           "carniceria": "Vea",
@@ -113,11 +113,16 @@
       ]
     },
     "bife_ancho": {
-      "mejor_precio": 22110.0,
-      "mejor_carniceria": "RES",
-      "promedio": 54257.46,
-      "variacion_pct": 7.4,
+      "mejor_precio": 20075.1,
+      "mejor_carniceria": "Vea",
+      "promedio": 50527.13,
+      "variacion_pct": -6.9,
       "precios": [
+        {
+          "carniceria": "Vea",
+          "precio_kg": 20075.1,
+          "url": "https://www.vea.com.ar/ojo-de-bife-magro-x-kg/p"
+        },
         {
           "carniceria": "RES",
           "precio_kg": 22110.0,
@@ -152,19 +157,14 @@
           "carniceria": "EQ Minorista 🏠",
           "precio_kg": 30000.0,
           "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 32500.0,
-          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "bife_angosto": {
       "mejor_precio": 21705.0,
       "mejor_carniceria": "Jumbo",
-      "promedio": 46411.11,
-      "variacion_pct": -4.3,
+      "promedio": 47663.65,
+      "variacion_pct": 2.7,
       "precios": [
         {
           "carniceria": "Jumbo",
@@ -187,11 +187,6 @@
           "url": "https://www.disco.com.ar/bife-de-chorizo-novillito-especial/p"
         },
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 24264.58,
-          "url": "https://www.jumbo.com.ar/bife-de-chorizo-novillito-especial/p"
-        },
-        {
           "carniceria": "Carrefour",
           "precio_kg": 24500.0,
           "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
@@ -205,6 +200,11 @@
           "carniceria": "El Origen",
           "precio_kg": 25900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/bife-de-chorizo-entero"
+        },
+        {
+          "carniceria": "RES",
+          "precio_kg": 26670.0,
+          "url": "https://www.res.com.ar/bife-angosto.html"
         }
       ]
     },
@@ -212,7 +212,7 @@
       "mejor_precio": 15000.0,
       "mejor_carniceria": "En Carne Propia",
       "promedio": 16500.0,
-      "variacion_pct": -2.4,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "En Carne Propia",
@@ -235,7 +235,7 @@
       "mejor_precio": 17000.0,
       "mejor_carniceria": "En Carne Propia",
       "promedio": 22176.45,
-      "variacion_pct": 1.1,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "En Carne Propia",
@@ -283,7 +283,7 @@
       "mejor_precio": 21082.5,
       "mejor_carniceria": "ChangoMás",
       "promedio": 40269.84,
-      "variacion_pct": 1.1,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -331,7 +331,7 @@
       "mejor_precio": 18362.18,
       "mejor_carniceria": "Vea",
       "promedio": 27738.46,
-      "variacion_pct": 5.3,
+      "variacion_pct": 3.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -378,8 +378,8 @@
     "entrana": {
       "mejor_precio": 16525.58,
       "mejor_carniceria": "Vea",
-      "promedio": 35820.73,
-      "variacion_pct": -1.5,
+      "promedio": 35494.03,
+      "variacion_pct": -0.9,
       "precios": [
         {
           "carniceria": "Vea",
@@ -427,7 +427,7 @@
       "mejor_precio": 12500.0,
       "mejor_carniceria": "En Carne Propia",
       "promedio": 15442.71,
-      "variacion_pct": 1.1,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "En Carne Propia",
@@ -470,7 +470,7 @@
       "mejor_precio": 12799.6,
       "mejor_carniceria": "Cordiez",
       "promedio": 34604.48,
-      "variacion_pct": 1.7,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Cordiez",
@@ -517,8 +517,8 @@
     "matambre": {
       "mejor_precio": 11990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 26888.36,
-      "variacion_pct": 0.4,
+      "promedio": 27400.16,
+      "variacion_pct": 1.9,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -541,11 +541,6 @@
           "url": "https://www.jumbo.com.ar/matambre-kosher-x-kg/p"
         },
         {
-          "carniceria": "ChangoMás",
-          "precio_kg": 13199.33,
-          "url": "https://www.masonline.com.ar/matambre-de-novillito-x-1-kg-2/p"
-        },
-        {
           "carniceria": "El Origen",
           "precio_kg": 13900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/matambre"
@@ -559,6 +554,11 @@
           "carniceria": "Disco",
           "precio_kg": 16278.7,
           "url": "https://www.disco.com.ar/matambre-novillito-especial/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 16278.7,
+          "url": "https://www.jumbo.com.ar/matambre-novillito-especial/p"
         }
       ]
     },
@@ -566,7 +566,7 @@
       "mejor_precio": 21399.0,
       "mejor_carniceria": "ChangoMás",
       "promedio": 25111.73,
-      "variacion_pct": 16.7,
+      "variacion_pct": 10.1,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -614,7 +614,7 @@
       "mejor_precio": 7840.94,
       "mejor_carniceria": "Vea",
       "promedio": 12914.6,
-      "variacion_pct": -4.9,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -661,8 +661,8 @@
     "paleta": {
       "mejor_precio": 14533.78,
       "mejor_carniceria": "Vea",
-      "promedio": 28210.11,
-      "variacion_pct": 8.1,
+      "promedio": 28135.84,
+      "variacion_pct": 1.5,
       "precios": [
         {
           "carniceria": "Vea",
@@ -709,8 +709,8 @@
     "peceto": {
       "mejor_precio": 19999.0,
       "mejor_carniceria": "Jumbo",
-      "promedio": 33879.87,
-      "variacion_pct": -3.4,
+      "promedio": 33830.16,
+      "variacion_pct": -0.1,
       "precios": [
         {
           "carniceria": "Jumbo",
@@ -758,7 +758,7 @@
       "mejor_precio": 9169.0,
       "mejor_carniceria": "Jumbo",
       "promedio": 15032.08,
-      "variacion_pct": 0.6,
+      "variacion_pct": 3.3,
       "precios": [
         {
           "carniceria": "Jumbo",
@@ -805,8 +805,8 @@
     "picada_especial": {
       "mejor_precio": 8252.7,
       "mejor_carniceria": "Vea",
-      "promedio": 18320.1,
-      "variacion_pct": 2.3,
+      "promedio": 17936.45,
+      "variacion_pct": -2.1,
       "precios": [
         {
           "carniceria": "Vea",
@@ -822,6 +822,11 @@
           "carniceria": "Jumbo",
           "precio_kg": 8252.7,
           "url": "https://www.jumbo.com.ar/carne-picada-especial-de-novillito/p"
+        },
+        {
+          "carniceria": "Cordiez",
+          "precio_kg": 8729.0,
+          "url": "https://www.cordiez.com.ar/picada-especial-1-kg/p"
         },
         {
           "carniceria": "Carrefour",
@@ -842,11 +847,6 @@
           "carniceria": "En Carne Propia",
           "precio_kg": 15200.0,
           "url": "https://encarnepropia.com.ar/tienda/oferta-molida-especial-x-2kg/"
-        },
-        {
-          "carniceria": "En Carne Propia",
-          "precio_kg": 16000.0,
-          "url": "https://encarnepropia.com.ar/tienda/molida-especial-x-kg/"
         }
       ]
     },
@@ -854,7 +854,7 @@
       "mejor_precio": 9989.9,
       "mejor_carniceria": "Vea",
       "promedio": 26655.43,
-      "variacion_pct": 0.8,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -901,8 +901,8 @@
     "tapa_asado": {
       "mejor_precio": 13490.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 22687.95,
-      "variacion_pct": 2.6,
+      "promedio": 22377.53,
+      "variacion_pct": -1.4,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -950,7 +950,7 @@
       "mejor_precio": 16277.22,
       "mejor_carniceria": "ChangoMás",
       "promedio": 26208.25,
-      "variacion_pct": 1.6,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -998,7 +998,7 @@
       "mejor_precio": 10136.52,
       "mejor_carniceria": "Vea",
       "promedio": 25570.31,
-      "variacion_pct": 0.4,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -1046,7 +1046,7 @@
       "mejor_precio": 10733.7,
       "mejor_carniceria": "Vea",
       "promedio": 15960.51,
-      "variacion_pct": 2.1,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -1093,18 +1093,13 @@
     "vacio": {
       "mejor_precio": 14132.67,
       "mejor_carniceria": "ChangoMás",
-      "promedio": 33898.34,
-      "variacion_pct": -1.6,
+      "promedio": 34361.11,
+      "variacion_pct": 1.4,
       "precios": [
         {
           "carniceria": "ChangoMás",
           "precio_kg": 14132.67,
           "url": "https://www.masonline.com.ar/vacio-de-novillito-x-800-gr/p"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 18990.0,
-          "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
         },
         {
           "carniceria": "Vea",
@@ -1135,6 +1130,11 @@
           "carniceria": "EQ Minorista 🏠",
           "precio_kg": 22900.0,
           "url": "supabase://carnes_precios.precio_local"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 24641.04,
+          "url": "https://www.disco.com.ar/vacio-de-novillito-por-kg-3/p"
         }
       ]
     }
