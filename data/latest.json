@@ -1,26 +1,29 @@
 {
-  "ultima_corrida": "2026-12-04",
-  "anterior": "2026-12-03",
-  "generado": "2026-12-04T12:02:17.832727+00:00",
+  "ultima_corrida": "2026-12-05",
+  "anterior": "2026-12-04",
+  "generado": "2026-12-05T12:12:32.699176+00:00",
   "carnicerias": [
     "Carrefour",
     "ChangoMás",
     "Cordiez",
     "Disco",
+    "Día",
     "EQ Minorista 🏠",
     "El Origen",
     "En Carne Propia",
     "IPCVA (referencia)",
     "Jumbo",
+    "La Anónima",
     "RES",
+    "Toledo",
     "Vea"
   ],
   "cortes": {
     "aguja": {
       "mejor_precio": 9999.0,
       "mejor_carniceria": "Cordiez",
-      "promedio": 17740.73,
-      "variacion_pct": 20.1,
+      "promedio": 16130.18,
+      "variacion_pct": -9.1,
       "precios": [
         {
           "carniceria": "Cordiez",
@@ -28,9 +31,29 @@
           "url": "https://www.cordiez.com.ar/aguja-parrillera-especial-x-kg/p"
         },
         {
+          "carniceria": "Vea",
+          "precio_kg": 10499.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 10499.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 10649.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
           "carniceria": "En Carne Propia",
           "precio_kg": 15000.0,
           "url": "https://encarnepropia.com.ar/tienda/aguja-parrillera/"
+        },
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 16090.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Vea",
@@ -41,35 +64,20 @@
           "carniceria": "Disco",
           "precio_kg": 18598.0,
           "url": "https://www.disco.com.ar/aguja-de-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 18598.0,
-          "url": "https://www.jumbo.com.ar/aguja-de-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 19457.86,
-          "url": "https://www.vea.com.ar/aguja-novillito-ca-2/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 19457.86,
-          "url": "https://www.disco.com.ar/aguja-novillito-ca-2/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 19457.86,
-          "url": "https://www.jumbo.com.ar/aguja-novillito-ca-2/p"
         }
       ]
     },
     "asado": {
-      "mejor_precio": 8678.9,
-      "mejor_carniceria": "Vea",
-      "promedio": 20982.3,
-      "variacion_pct": 2.4,
+      "mejor_precio": 6990.0,
+      "mejor_carniceria": "Día",
+      "promedio": 18481.32,
+      "variacion_pct": -10.4,
       "precios": [
+        {
+          "carniceria": "Día",
+          "precio_kg": 6990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "Vea",
           "precio_kg": 8678.9,
@@ -104,107 +112,102 @@
           "carniceria": "Vea",
           "precio_kg": 9552.86,
           "url": "https://www.vea.com.ar/asado-novillito-patagonica-sur-x-kg/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 9552.86,
-          "url": "https://www.disco.com.ar/asado-novillito-patagonica-sur-x-kg/p"
         }
       ]
     },
     "bife_ancho": {
-      "mejor_precio": 22110.0,
-      "mejor_carniceria": "RES",
-      "promedio": 56730.33,
-      "variacion_pct": 15.0,
+      "mejor_precio": 17900.0,
+      "mejor_carniceria": "Día",
+      "promedio": 47684.24,
+      "variacion_pct": -15.9,
       "precios": [
+        {
+          "carniceria": "Día",
+          "precio_kg": 17900.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 17990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 19099.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 20075.1,
+          "url": "https://www.vea.com.ar/ojo-de-bife-magro-x-kg/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 20075.1,
+          "url": "https://www.disco.com.ar/ojo-de-bife-magro-x-kg/p"
+        },
         {
           "carniceria": "RES",
           "precio_kg": 22110.0,
           "url": "https://www.res.com.ar/bife-ancho.html"
         },
         {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 28000.0,
-          "url": "supabase://carnes_precios.precio_local"
+          "carniceria": "Vea",
+          "precio_kg": 23215.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 28000.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "El Origen",
-          "precio_kg": 28900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/ojo-de-bife-entero"
-        },
-        {
-          "carniceria": "ChangoMás",
-          "precio_kg": 29082.5,
-          "url": "https://www.masonline.com.ar/ojo-de-bife-de-novillito-x-800-gr-4/p"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 30000.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 32500.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "El Origen",
-          "precio_kg": 32900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/ojo-de-bife"
+          "carniceria": "Vea",
+          "precio_kg": 23215.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "bife_angosto": {
-      "mejor_precio": 23999.0,
-      "mejor_carniceria": "Cordiez",
-      "promedio": 49325.07,
-      "variacion_pct": 51.0,
+      "mejor_precio": 14986.9,
+      "mejor_carniceria": "Vea",
+      "promedio": 32515.32,
+      "variacion_pct": -34.1,
       "precios": [
         {
-          "carniceria": "Cordiez",
-          "precio_kg": 23999.0,
-          "url": "https://www.cordiez.com.ar/bife-de-chorizo-especial-x-kg/p"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 24500.0,
-          "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 25000.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
           "carniceria": "Vea",
-          "precio_kg": 25015.38,
-          "url": "https://www.vea.com.ar/bife-de-chorizo-novillito-especial/p"
+          "precio_kg": 14986.9,
+          "url": "https://www.vea.com.ar/bife-de-chorizo-novillito-2/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 25015.38,
-          "url": "https://www.disco.com.ar/bife-de-chorizo-novillito-especial/p"
+          "precio_kg": 14986.9,
+          "url": "https://www.disco.com.ar/bife-de-chorizo-novillito-2/p"
         },
         {
-          "carniceria": "El Origen",
-          "precio_kg": 25900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/bife-de-chorizo-entero"
+          "carniceria": "Jumbo",
+          "precio_kg": 14986.9,
+          "url": "https://www.jumbo.com.ar/bife-de-chorizo-novillito-2/p"
         },
         {
-          "carniceria": "RES",
-          "precio_kg": 26670.0,
-          "url": "https://www.res.com.ar/bife-angosto.html"
+          "carniceria": "Toledo",
+          "precio_kg": 17990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "En Carne Propia",
-          "precio_kg": 27500.0,
-          "url": "https://encarnepropia.com.ar/tienda/bife-de-chorizo-x-kg/"
+          "carniceria": "ChangoMás",
+          "precio_kg": 18699.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 18699.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 21705.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 24264.58,
+          "url": "https://www.vea.com.ar/bife-de-chorizo-novillito-especial/p"
         }
       ]
     },
@@ -232,15 +235,25 @@
       ]
     },
     "bola_lomo": {
-      "mejor_precio": 17000.0,
-      "mejor_carniceria": "En Carne Propia",
-      "promedio": 22176.45,
-      "variacion_pct": 4.3,
+      "mejor_precio": 16590.0,
+      "mejor_carniceria": "La Anónima",
+      "promedio": 21397.63,
+      "variacion_pct": -3.5,
       "precios": [
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 16590.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "En Carne Propia",
           "precio_kg": 17000.0,
           "url": "https://encarnepropia.com.ar/tienda/bola-de-lomo/"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 17399.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "El Origen",
@@ -255,40 +268,40 @@
         {
           "carniceria": "ChangoMás",
           "precio_kg": 20199.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 20199.0,
           "url": "https://www.masonline.com.ar/bola-de-lomo-feteada-de-novillito-x-600-gr/p"
         },
         {
-          "carniceria": "Vea",
-          "precio_kg": 21198.0,
-          "url": "https://www.vea.com.ar/bola-de-lomo-de-novillo-por-kg-2/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 21198.0,
-          "url": "https://www.disco.com.ar/bola-de-lomo-de-novillo-por-kg-2/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 21198.0,
-          "url": "https://www.jumbo.com.ar/bola-de-lomo-de-novillo-por-kg-2/p"
-        },
-        {
-          "carniceria": "RES",
-          "precio_kg": 22110.0,
-          "url": "https://www.res.com.ar/bola-de-lomo.html"
+          "carniceria": "ChangoMás",
+          "precio_kg": 20499.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "colita_cuadril": {
-      "mejor_precio": 14999.5,
-      "mejor_carniceria": "Jumbo",
-      "promedio": 40135.35,
-      "variacion_pct": 25.6,
+      "mejor_precio": 10990.0,
+      "mejor_carniceria": "Día",
+      "promedio": 31861.65,
+      "variacion_pct": -20.6,
       "precios": [
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 14999.5,
-          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+          "carniceria": "Día",
+          "precio_kg": 10990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 11999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 18890.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "ChangoMás",
@@ -314,54 +327,34 @@
           "carniceria": "Disco",
           "precio_kg": 23998.0,
           "url": "https://www.disco.com.ar/colita-de-cuadril-tipo-gondola-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 23998.0,
-          "url": "https://www.jumbo.com.ar/colita-de-cuadril-tipo-gondola-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 24999.0,
-          "url": "https://www.cordiez.com.ar/colita-de-cuadril-especial-x-kg/p"
         }
       ]
     },
     "cuadril": {
-      "mejor_precio": 10762.5,
-      "mejor_carniceria": "Jumbo",
-      "promedio": 27218.67,
-      "variacion_pct": 5.7,
+      "mejor_precio": 18362.18,
+      "mejor_carniceria": "Vea",
+      "promedio": 28030.17,
+      "variacion_pct": 5.6,
       "precios": [
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 10762.5,
-          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
-        },
-        {
           "carniceria": "Vea",
-          "precio_kg": 18930.34,
+          "precio_kg": 18362.18,
           "url": "https://www.vea.com.ar/cuadril-trozo-novillito-especial/p"
         },
         {
           "carniceria": "Vea",
-          "precio_kg": 18930.34,
+          "precio_kg": 18362.18,
           "url": "https://www.vea.com.ar/cuadril-churrasco-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 18930.34,
+          "precio_kg": 18362.18,
           "url": "https://www.disco.com.ar/cuadril-churrasco-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 18930.34,
+          "precio_kg": 18362.18,
           "url": "https://www.disco.com.ar/cuadril-trozo-novillito-especial/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 18930.34,
-          "url": "https://www.jumbo.com.ar/cuadril-trozo-novillito-especial/p"
         },
         {
           "carniceria": "El Origen",
@@ -370,16 +363,26 @@
         },
         {
           "carniceria": "ChangoMás",
+          "precio_kg": 20000.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
           "precio_kg": 20999.17,
           "url": "https://www.masonline.com.ar/cuadril-de-novillito-x-900-gr/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21299.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "entrana": {
       "mejor_precio": 16525.58,
       "mejor_carniceria": "Vea",
-      "promedio": 36136.85,
-      "variacion_pct": 4.3,
+      "promedio": 34878.88,
+      "variacion_pct": -3.5,
       "precios": [
         {
           "carniceria": "Vea",
@@ -402,6 +405,11 @@
           "url": "https://www.disco.com.ar/centro-de-entrana-fresco-4/p"
         },
         {
+          "carniceria": "ChangoMás",
+          "precio_kg": 20000.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
           "carniceria": "Vea",
           "precio_kg": 20611.38,
           "url": "https://www.vea.com.ar/centro-de-entrana-fresco/p"
@@ -415,29 +423,34 @@
           "carniceria": "Jumbo",
           "precio_kg": 23398.0,
           "url": "https://www.jumbo.com.ar/entrana-tipo-ii-mostrador-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "RES",
-          "precio_kg": 23500.0,
-          "url": "https://www.res.com.ar/entra-a.html"
         }
       ]
     },
     "falda": {
-      "mejor_precio": 12500.0,
-      "mejor_carniceria": "En Carne Propia",
-      "promedio": 15442.71,
-      "variacion_pct": 1.4,
+      "mejor_precio": 9290.0,
+      "mejor_carniceria": "La Anónima",
+      "promedio": 15321.42,
+      "variacion_pct": -0.8,
       "precios": [
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 9290.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 9990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 10990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "En Carne Propia",
           "precio_kg": 12500.0,
           "url": "https://encarnepropia.com.ar/tienda/oferta-falda-x-2kg/"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 12999.0,
-          "url": "https://www.cordiez.com.ar/falda-especial-x-kg/p"
         },
         {
           "carniceria": "En Carne Propia",
@@ -445,33 +458,33 @@
           "url": "https://encarnepropia.com.ar/tienda/producto-09/"
         },
         {
-          "carniceria": "Vea",
-          "precio_kg": 15810.0,
-          "url": "https://www.vea.com.ar/falda-novillito/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 14299.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 16290.0,
-          "url": "https://www.disco.com.ar/falda-novillito/p"
+          "carniceria": "Cordiez",
+          "precio_kg": 14999.0,
+          "url": "https://www.cordiez.com.ar/falda-especial-x-kg/p"
         },
         {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 18000.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 18500.0,
-          "url": "supabase://carnes_precios.precio_local"
+          "carniceria": "Cordiez",
+          "precio_kg": 14999.0,
+          "url": "https://www.cordiez.com.ar/falda-deshuesada-especial-novara-x-kg/p"
         }
       ]
     },
     "lomo": {
-      "mejor_precio": 12799.6,
-      "mejor_carniceria": "Cordiez",
-      "promedio": 34056.13,
-      "variacion_pct": -1.2,
+      "mejor_precio": 11290.0,
+      "mejor_carniceria": "Día",
+      "promedio": 34444.19,
+      "variacion_pct": 1.1,
       "precios": [
+        {
+          "carniceria": "Día",
+          "precio_kg": 11290.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "Cordiez",
           "precio_kg": 12799.6,
@@ -481,6 +494,16 @@
           "carniceria": "Cordiez",
           "precio_kg": 16666.0,
           "url": "https://www.cordiez.com.ar/lomo-especial-x-kg/p"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 17169.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 18500.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Vea",
@@ -496,29 +519,14 @@
           "carniceria": "Jumbo",
           "precio_kg": 19041.68,
           "url": "https://www.jumbo.com.ar/lomo-de-ternera-gondola-bandeja-1-kg-2/p"
-        },
-        {
-          "carniceria": "ChangoMás",
-          "precio_kg": 19221.67,
-          "url": "https://www.masonline.com.ar/lomo-de-novillito-x-800-gr/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 21998.0,
-          "url": "https://www.vea.com.ar/lomo-veteado-sin-atributo-sin-atributo-sin-atributo-sin-atributo-2/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 21998.0,
-          "url": "https://www.vea.com.ar/lomo-liso-de-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
         }
       ]
     },
     "matambre": {
       "mejor_precio": 11990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 28898.81,
-      "variacion_pct": 17.9,
+      "promedio": 25091.42,
+      "variacion_pct": -13.2,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -531,52 +539,72 @@
           "url": "https://www.masonline.com.ar/matambre-de-novillito-x-1-kg-2/p"
         },
         {
+          "carniceria": "La Anónima",
+          "precio_kg": 13890.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
           "carniceria": "El Origen",
           "precio_kg": 13900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/matambre"
         },
         {
+          "carniceria": "La Anónima",
+          "precio_kg": 15590.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
           "carniceria": "Vea",
-          "precio_kg": 16782.5,
+          "precio_kg": 16278.7,
           "url": "https://www.vea.com.ar/matambre-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 16782.5,
+          "precio_kg": 16278.7,
           "url": "https://www.disco.com.ar/matambre-novillito-especial/p"
         },
         {
           "carniceria": "Jumbo",
-          "precio_kg": 16782.5,
+          "precio_kg": 16278.7,
           "url": "https://www.jumbo.com.ar/matambre-novillito-especial/p"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 18399.2,
-          "url": "https://www.cordiez.com.ar/matambre-especial-x-kg/p"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 20000.0,
-          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "nalga": {
-      "mejor_precio": 21399.0,
-      "mejor_carniceria": "ChangoMás",
-      "promedio": 25111.73,
-      "variacion_pct": 9.0,
+      "mejor_precio": 18190.0,
+      "mejor_carniceria": "La Anónima",
+      "promedio": 24493.7,
+      "variacion_pct": 7.4,
       "precios": [
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 18190.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 19990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21399.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "ChangoMás",
           "precio_kg": 21399.0,
           "url": "https://www.masonline.com.ar/nalga-feteada-1kg/p"
         },
         {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 22000.0,
-          "url": "supabase://carnes_precios.precio_local"
+          "carniceria": "ChangoMás",
+          "precio_kg": 21699.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 21990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "EQ Minorista 🏠",
@@ -584,52 +612,32 @@
           "url": "supabase://carnes_precios.precio_local"
         },
         {
-          "carniceria": "Cordiez",
-          "precio_kg": 22999.0,
-          "url": "https://www.cordiez.com.ar/nalga-especial-x-kg/p"
-        },
-        {
-          "carniceria": "En Carne Propia",
-          "precio_kg": 24000.0,
-          "url": "https://encarnepropia.com.ar/tienda/nalga/"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 24999.0,
-          "url": "https://www.cordiez.com.ar/nalga-en-trozo-especial-novara-x-kg/p"
-        },
-        {
-          "carniceria": "El Origen",
-          "precio_kg": 27900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/nalga-feteada"
-        },
-        {
-          "carniceria": "RES",
-          "precio_kg": 29710.0,
-          "url": "https://www.res.com.ar/nalga.html"
+          "carniceria": "EQ Minorista 🏠",
+          "precio_kg": 22000.0,
+          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "osobuco": {
-      "mejor_precio": 8083.34,
+      "mejor_precio": 7840.94,
       "mejor_carniceria": "Vea",
-      "promedio": 13635.09,
-      "variacion_pct": 3.4,
+      "promedio": 14088.34,
+      "variacion_pct": 3.3,
       "precios": [
         {
           "carniceria": "Vea",
-          "precio_kg": 8083.34,
+          "precio_kg": 7840.94,
           "url": "https://www.vea.com.ar/osobuco-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 8083.34,
+          "precio_kg": 7840.94,
           "url": "https://www.disco.com.ar/osobuco-novillito-especial/p"
         },
         {
           "carniceria": "Jumbo",
-          "precio_kg": 8083.34,
-          "url": "https://www.jumbo.com.ar/osobuco-novillito-especial/p"
+          "precio_kg": 9999.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
         },
         {
           "carniceria": "Carrefour",
@@ -642,76 +650,96 @@
           "url": "https://encarnepropia.com.ar/tienda/oferta-osobuco-x-2kg/"
         },
         {
-          "carniceria": "RES",
-          "precio_kg": 12900.0,
-          "url": "https://www.res.com.ar/osobuco.html"
+          "carniceria": "ChangoMás",
+          "precio_kg": 12199.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "Vea",
-          "precio_kg": 13198.0,
-          "url": "https://www.vea.com.ar/osobuco-de-novillo-por-kg/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 12199.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 13198.0,
-          "url": "https://www.disco.com.ar/osobuco-de-novillo-por-kg/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 12399.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "paleta": {
-      "mejor_precio": 14230.98,
-      "mejor_carniceria": "Vea",
-      "promedio": 26868.36,
-      "variacion_pct": 22.4,
+      "mejor_precio": 7490.0,
+      "mejor_carniceria": "Día",
+      "promedio": 22110.13,
+      "variacion_pct": -16.2,
       "precios": [
         {
-          "carniceria": "Vea",
-          "precio_kg": 14230.98,
-          "url": "https://www.vea.com.ar/paleta-americano-novillito-especial/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 14230.98,
-          "url": "https://www.disco.com.ar/paleta-americano-novillito-especial/p"
+          "carniceria": "Día",
+          "precio_kg": 7490.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Vea",
-          "precio_kg": 14651.46,
-          "url": "https://www.vea.com.ar/paleta-trozo-novillito-especial/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 14651.46,
-          "url": "https://www.vea.com.ar/paleta-churrasco-novillito-especial/p"
+          "precio_kg": 9137.1,
+          "url": "https://www.vea.com.ar/paleta-con-hueso-x-kg-bja-kg-1-2/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 14651.46,
-          "url": "https://www.disco.com.ar/paleta-churrasco-novillito-especial/p"
+          "precio_kg": 9137.1,
+          "url": "https://www.disco.com.ar/paleta-con-hueso-x-kg-bja-kg-1-2/p"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 14651.46,
-          "url": "https://www.disco.com.ar/paleta-trozo-novillito-especial/p"
+          "carniceria": "Jumbo",
+          "precio_kg": 9137.1,
+          "url": "https://www.jumbo.com.ar/paleta-con-hueso-x-kg-bja-kg-1-2/p"
         },
         {
           "carniceria": "ChangoMás",
-          "precio_kg": 14749.17,
-          "url": "https://www.masonline.com.ar/paleta-de-novillito-x-800gr/p"
+          "precio_kg": 10999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "Cordiez",
-          "precio_kg": 14999.0,
-          "url": "https://www.cordiez.com.ar/paleta-de-oferta-de-novillo-x-kg/p"
+          "carniceria": "Toledo",
+          "precio_kg": 11880.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 12972.22,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 14533.78,
+          "url": "https://www.vea.com.ar/paleta-americano-novillito-especial/p"
         }
       ]
     },
     "peceto": {
-      "mejor_precio": 20749.17,
-      "mejor_carniceria": "ChangoMás",
-      "promedio": 35601.19,
-      "variacion_pct": 8.9,
+      "mejor_precio": 10337.9,
+      "mejor_carniceria": "Vea",
+      "promedio": 31345.8,
+      "variacion_pct": -12.0,
       "precios": [
+        {
+          "carniceria": "Vea",
+          "precio_kg": 10337.9,
+          "url": "https://www.vea.com.ar/peceto-al-horno-elaboracion-propia-x-kg/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 10337.9,
+          "url": "https://www.disco.com.ar/peceto-al-horno-elaboracion-propia-x-kg/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 10337.9,
+          "url": "https://www.jumbo.com.ar/peceto-al-horno-elaboracion-propia-x-kg/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 19999.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+        },
         {
           "carniceria": "ChangoMás",
           "precio_kg": 20749.17,
@@ -731,35 +759,30 @@
           "carniceria": "En Carne Propia",
           "precio_kg": 23000.0,
           "url": "https://encarnepropia.com.ar/tienda/peceto-venta-por-unidad-14-kg-aprox-2/"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 23999.0,
-          "url": "https://www.cordiez.com.ar/peceto-especial-x-kg/p"
-        },
-        {
-          "carniceria": "El Origen",
-          "precio_kg": 26900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/peceto-feteado"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 27805.58,
-          "url": "https://www.vea.com.ar/peceto-novillito-especial/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 27805.58,
-          "url": "https://www.disco.com.ar/peceto-novillito-especial/p"
         }
       ]
     },
     "picada_comun": {
-      "mejor_precio": 10900.0,
-      "mejor_carniceria": "En Carne Propia",
-      "promedio": 15305.6,
-      "variacion_pct": -68.3,
+      "mejor_precio": 6999.0,
+      "mejor_carniceria": "ChangoMás",
+      "promedio": 14502.15,
+      "variacion_pct": -1.6,
       "precios": [
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 6999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 6999.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 7999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "En Carne Propia",
           "precio_kg": 10900.0,
@@ -772,51 +795,36 @@
         },
         {
           "carniceria": "Vea",
-          "precio_kg": 12632.1,
+          "precio_kg": 11990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 12252.14,
           "url": "https://www.vea.com.ar/molida-comun/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 12632.1,
+          "precio_kg": 12252.14,
           "url": "https://www.disco.com.ar/carne-vacuna-picada-comun-2/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 12632.1,
-          "url": "https://www.disco.com.ar/molida-comun/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 12632.1,
-          "url": "https://www.jumbo.com.ar/molida-comun/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 13998.0,
-          "url": "https://www.vea.com.ar/picada-comun-novillito/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 13998.0,
-          "url": "https://www.vea.com.ar/carne-vacuna-picada-comun-2/p"
         }
       ]
     },
     "picada_especial": {
-      "mejor_precio": 6990.0,
+      "mejor_precio": 8729.0,
       "mejor_carniceria": "Cordiez",
-      "promedio": 18723.06,
-      "variacion_pct": 6.2,
+      "promedio": 18112.79,
+      "variacion_pct": -3.3,
       "precios": [
         {
           "carniceria": "Cordiez",
-          "precio_kg": 6990.0,
+          "precio_kg": 8729.0,
           "url": "https://www.cordiez.com.ar/picada-especial-1-kg/p"
         },
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 11719.5,
-          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+          "carniceria": "Toledo",
+          "precio_kg": 10990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Carrefour",
@@ -824,9 +832,19 @@
           "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
         },
         {
+          "carniceria": "Jumbo",
+          "precio_kg": 12999.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+        },
+        {
           "carniceria": "RES",
           "precio_kg": 13900.0,
           "url": "https://www.res.com.ar/carne-picada-premium-promo.html"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 14900.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "En Carne Propia",
@@ -834,27 +852,17 @@
           "url": "https://encarnepropia.com.ar/tienda/oferta-molida-especial-x-2kg/"
         },
         {
-          "carniceria": "En Carne Propia",
-          "precio_kg": 16000.0,
-          "url": "https://encarnepropia.com.ar/tienda/molida-especial-x-kg/"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 16598.0,
-          "url": "https://www.vea.com.ar/carne-picada-especial-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 16598.0,
-          "url": "https://www.disco.com.ar/carne-picada-especial-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 15799.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "roast_beef": {
       "mejor_precio": 9989.9,
       "mejor_carniceria": "Vea",
-      "promedio": 22990.39,
-      "variacion_pct": -5.2,
+      "promedio": 22036.48,
+      "variacion_pct": -4.1,
       "precios": [
         {
           "carniceria": "Vea",
@@ -872,47 +880,47 @@
           "url": "https://www.jumbo.com.ar/roast-beef-trozo-ternera-jumbo-neuquen-x-kg/p"
         },
         {
+          "carniceria": "ChangoMás",
+          "precio_kg": 11499.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
           "carniceria": "Vea",
-          "precio_kg": 12297.7,
+          "precio_kg": 12779.86,
           "url": "https://www.vea.com.ar/roast-beef-churrasco-novillito-especial/p"
         },
         {
           "carniceria": "Vea",
-          "precio_kg": 12297.7,
+          "precio_kg": 12779.86,
           "url": "https://www.vea.com.ar/roast-beef-trozo-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 12297.7,
+          "precio_kg": 12779.86,
           "url": "https://www.disco.com.ar/roast-beef-churrasco-novillito-especial/p"
         },
         {
           "carniceria": "Disco",
-          "precio_kg": 12297.7,
+          "precio_kg": 12779.86,
           "url": "https://www.disco.com.ar/roast-beef-trozo-novillito-especial/p"
-        },
-        {
-          "carniceria": "RES",
-          "precio_kg": 14900.0,
-          "url": "https://www.res.com.ar/roast-beef-en-churrascos-promo.html"
         }
       ]
     },
     "tapa_asado": {
-      "mejor_precio": 7749.5,
-      "mejor_carniceria": "Jumbo",
-      "promedio": 22260.51,
-      "variacion_pct": 5.9,
+      "mejor_precio": 10824.17,
+      "mejor_carniceria": "ChangoMás",
+      "promedio": 20879.04,
+      "variacion_pct": -6.2,
       "precios": [
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 7749.5,
-          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+          "carniceria": "ChangoMás",
+          "precio_kg": 10824.17,
+          "url": "https://www.masonline.com.ar/tapa-de-asado-de-novillito-x-800-gr-3/p"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 13380.5,
-          "url": "https://www.disco.com.ar/tapa-de-asado-novillito-especial/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 10999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Carrefour",
@@ -920,37 +928,37 @@
           "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
         },
         {
-          "carniceria": "ChangoMás",
-          "precio_kg": 15249.17,
-          "url": "https://www.masonline.com.ar/tapa-de-asado-de-novillito-x-800-gr-3/p"
+          "carniceria": "Disco",
+          "precio_kg": 14214.98,
+          "url": "https://www.disco.com.ar/tapa-de-asado-novillito-especial/p"
         },
         {
-          "carniceria": "El Origen",
-          "precio_kg": 17900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/tapa-de-asado-entera"
+          "carniceria": "La Anónima",
+          "precio_kg": 15090.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 18000.0,
-          "url": "supabase://carnes_precios.precio_local"
+          "carniceria": "La Anónima",
+          "precio_kg": 15090.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "El Origen",
-          "precio_kg": 18900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/tapa-de-asado"
+          "carniceria": "Jumbo",
+          "precio_kg": 15499.0,
+          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
         },
         {
-          "carniceria": "RES",
-          "precio_kg": 19900.0,
-          "url": "https://www.res.com.ar/tapa-de-asado.html"
+          "carniceria": "Vea",
+          "precio_kg": 16475.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "tapa_cuadril": {
       "mejor_precio": 16277.22,
       "mejor_carniceria": "ChangoMás",
-      "promedio": 26171.78,
-      "variacion_pct": -1.3,
+      "promedio": 26519.25,
+      "variacion_pct": 1.3,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -988,17 +996,17 @@
           "url": "https://www.cordiez.com.ar/tapa-de-cuadril-especial-novara-x-kg/p"
         },
         {
-          "carniceria": "RES",
-          "precio_kg": 46200.0,
-          "url": "https://www.res.com.ar/pica-a.html"
+          "carniceria": "ChangoMás",
+          "precio_kg": 29299.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "tapa_nalga": {
       "mejor_precio": 10136.52,
       "mejor_carniceria": "Vea",
-      "promedio": 25123.87,
-      "variacion_pct": 1.6,
+      "promedio": 24290.07,
+      "variacion_pct": -3.3,
       "precios": [
         {
           "carniceria": "Vea",
@@ -1031,37 +1039,42 @@
           "url": "https://www.vea.com.ar/tapa-de-nalga-novillito/p"
         },
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 16999.0,
-          "url": "https://www.jumbo.com.ar/carnes/carne-vacuna"
+          "carniceria": "La Anónima",
+          "precio_kg": 16590.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
-          "carniceria": "El Origen",
-          "precio_kg": 17900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/tapa-de-nalga"
+          "carniceria": "La Anónima",
+          "precio_kg": 16590.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     },
     "tortuguita": {
-      "mejor_precio": 15798.0,
-      "mejor_carniceria": "Vea",
-      "promedio": 18760.22,
-      "variacion_pct": 17.4,
+      "mejor_precio": 14990.0,
+      "mejor_carniceria": "Toledo",
+      "promedio": 18237.94,
+      "variacion_pct": -2.8,
       "precios": [
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 14990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "Vea",
           "precio_kg": 15798.0,
           "url": "https://www.vea.com.ar/tortuguita-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 15798.0,
-          "url": "https://www.disco.com.ar/tortuguita-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
-        },
-        {
           "carniceria": "Jumbo",
           "precio_kg": 15798.0,
           "url": "https://www.jumbo.com.ar/tortuguita-novillo-sin-atributo-sin-atributo-sin-atributo-sin-atributo/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 17199.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "En Carne Propia",
@@ -1081,25 +1094,45 @@
         {
           "carniceria": "Cordiez",
           "precio_kg": 19999.0,
-          "url": "https://www.cordiez.com.ar/tortuguita-especial-novara-x-kg/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 21053.46,
-          "url": "https://www.vea.com.ar/tortuguita-novillito-ca/p"
+          "url": "https://www.cordiez.com.ar/tortuguita-especial-x-kg/p"
         }
       ]
     },
     "vacio": {
-      "mejor_precio": 14132.67,
-      "mejor_carniceria": "ChangoMás",
-      "promedio": 33348.02,
-      "variacion_pct": 7.3,
+      "mejor_precio": 13990.0,
+      "mejor_carniceria": "Toledo",
+      "promedio": 30036.81,
+      "variacion_pct": -9.9,
       "precios": [
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 13990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
         {
           "carniceria": "ChangoMás",
           "precio_kg": 14132.67,
           "url": "https://www.masonline.com.ar/vacio-de-novillito-x-800-gr/p"
+        },
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 17390.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "La Anónima",
+          "precio_kg": 17390.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "Toledo",
+          "precio_kg": 17990.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 18899.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         },
         {
           "carniceria": "Carrefour",
@@ -1107,34 +1140,9 @@
           "url": "https://www.carrefour.com.ar/carnes-y-pescados/carne-vacuna"
         },
         {
-          "carniceria": "Vea",
-          "precio_kg": 20302.78,
-          "url": "https://www.vea.com.ar/vacio-novillito-especial/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 20302.78,
-          "url": "https://www.disco.com.ar/vacio-novillito-especial/p"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 21980.0,
-          "url": "https://www.cordiez.com.ar/vacio-especial-x-kg/p"
-        },
-        {
-          "carniceria": "El Origen",
-          "precio_kg": 22900.0,
-          "url": "https://carniceriaelorigen.com/cortes-vacunos/vacio-entero"
-        },
-        {
-          "carniceria": "EQ Minorista 🏠",
-          "precio_kg": 22900.0,
-          "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 24641.04,
-          "url": "https://www.disco.com.ar/vacio-de-novillito-por-kg/p"
+          "carniceria": "ChangoMás",
+          "precio_kg": 18999.0,
+          "url": "https://datos.gob.ar/dataset/produccion-precios-claros---base-sepa"
         }
       ]
     }
