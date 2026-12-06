@@ -1,17 +1,20 @@
 """
-Scraper de Hiper Libertad (https://www.hiperlibertad.com.ar)
-Cadena de Carrefour para Córdoba/Mendoza/Norte. Plataforma: VTEX.
+Hiper Libertad (Córdoba) -> hoy es La Anónima Córdoba.
+
+hiperlibertad.com.ar ya no tiene tienda propia: redirige a www.laanonima.com.ar
+(la API VTEX vieja daba 403 desde Actions y 404 desde Argentina). Los hiper de
+Córdoba capital (Jacinto Ríos, Rivera, Ruta 9 / Sabattini, Lugones) figuran
+como sucursales de La Anónima con precios propios, distintos de los de la
+Patagonia.
+
+Reusa el scraper de La Anónima eligiendo la sucursal por código postal 5000
+(Córdoba capital), igual que lo haría un visitante del sitio.
 """
-from .vtex_base import VTEXScraper
+from .la_anonima import LaAnonimaScraper
 
 
-class HiperLibertadScraper(VTEXScraper):
-    nombre = "Hiper Libertad"
+class HiperLibertadScraper(LaAnonimaScraper):
+    nombre = "La Anónima Córdoba"
     segmento = "commodity"
-    base_url = "https://www.hiperlibertad.com.ar"
-    # ⚠️ Verificar con: python discover_vtex.py https://www.hiperlibertad.com.ar
-    # Categoría "Carnicería / Carne Vacuna" — fallback al ID típico de VTEX-supers (322).
-    # Categoría "Carnes" (genérica). La 588 (Carne vacuna) está vacía;
-    # la 587 incluye vacuno + cerdo + pollo pero el normalizador filtra después.
-    categoria_carne_id = "587"
-    sales_channel = 1
+    codigo_postal = "5000"
+    sucursal_fallback = "178"         # Córdoba Jacinto Ríos (ex Hiper Libertad)

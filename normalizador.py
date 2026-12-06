@@ -97,7 +97,9 @@ PATRONES: list[tuple[str, str]] = [
     (r"\b(carne\s+)?molida\s+especial\b",          "picada_especial"),   # así se dice en Córdoba
     (r"\b(carne\s+)?molida(\s+comun)?\b",           "picada_comun"),
     (r"\b(carne\s+)?picada\s+especial\b",          "picada_especial"),
-    (r"\b(carne\s+)?picada\s+(magra|premium)\b",   "picada_especial"),
+    (r"\b(carne\s+)?picada\s+(magra|premium|tartare)\b",   "picada_especial"),
+    # picada de un corte magro ("Picada De Nalga Catter Meat 500 Gr." en Día)
+    (r"\b(carne\s+)?picada\s+de\s+(nalga|cuadrada|bola\s+de\s+lomo|peceto|lomo)\b", "picada_especial"),
     (r"\b(carne\s+)?picada(\s+comun)?\b",          "picada_comun"),
 
     # ─── Bifes ───
@@ -143,9 +145,19 @@ IGNORAR = [
     r"\bpollo|\bave\b",
     r"\bcerdo|\bbondiola|\bpechito",
     r"\bcordero",
+    r"\blechon|\bchivito|\bconejo",           # "Costillar Lechón Cong." caía en asado
+    r"\bmuslos?\b|\bpechugas?\b|\bsupremas?\b|\bpatas\b",   # pollo "Muslo Vacio 900g"
     r"\bpescado|\bsalm[óo]n|\bmerluza|\bat[úu]n",
-    r"\bvegana?\b|\bplant[\s-]?based\b",
+    r"\bvegana?\b|\bplant[\s-]?based\b|\bvegetarian",
     r"\bcongelad",   # por ahora ignoramos congelados
+    r"\bcong\b",     # abreviado: "Vacio De Novillito Ca-cong.", "Costillar ... Cong."
+    # No-carne de los supers que matchea por "paleta", "picada", "asado", "vacío":
+    r"\bcafe\b",                                         # "Café ... Molido Vacio"
+    r"\bping\s*pong\b|\bpadel\b|\bmaquillaje\b|\bsombras\b|\bpincel",
+    r"\bhelad[oa]s?\b|\biberic[oa]\b",                   # "Paleta Helada", "Paleta Ibérica"
+    r"\bpapas\s+fritas\b|\bsnacks?\b|\bfrutos\s+secos\b|\bcebolla\b",
+    r"\bpicada\s+surtida\b",                             # picada de fiambres
+    r"\ba\s+la\s+pizza\b|\bcon\s+salsa\b",               # platos de rotisería
     # No-carne que matcheaba por "al vacío", "lomo", "osobuco" en el nombre:
     r"\bquesos?\b",                          # "Queso Mozzarella al vacío"
     r"\bsalam[ei]|\bsalamin",                # salame/salamin feteado al vacío
@@ -283,6 +295,24 @@ if __name__ == "__main__":
         ("MOLIDA ESPECIAL X KG", "picada_especial"),
         ("OFERTA Molida común x 2kg", "picada_comun"),
         ("Costillar c/carne s/falda (asado de tira)", "asado"),
+        # Supermercados VTEX (dic-2026)
+        ("Picada De Nalga Catter Meat 500 Gr.", "picada_especial"),
+        ("Picada tartare de Novillito x kg", "picada_especial"),
+        ("Picada Comun Novillito", "picada_comun"),
+        ("Costillar Lechón Cong. Envasado Al Vacio", None),
+        ("Vacio De Novillito Ca-cong.", None),
+        ("Muslo Vacio 900g", None),
+        ("Café Aroma Classico Molido Vacio Gimoka 250 Gr", None),
+        ("Paleta Ping Pong Hobby Stiga", None),
+        ("Paleta Helada Luccianos Minion Icepop 100 Gr", None),
+        ("Paleta Iberica Cortada A Cuchillo X 90 Grs España", None),
+        ("Cebolla Finamente Picada Badia 113,4g", None),
+        ("Picada Surtida Weiss 250 Gr", None),
+        ("Matambre A La Pizza X Kg", None),
+        ("Colita de Cuadril con Salsa Criolla x 1 Un", None),
+        ("Paleta Churrasco Novillito", "paleta"),
+        ("Bife De Chorizo 900 G", "bife_angosto"),
+        ("Nalga Feteada De Novillito 700 G", "nalga"),
         # Ignorar (otra carne / no carne / preparados)
         ("Hamburguesas Paty x 4u", None),
         ("Milanesas de carne", None),

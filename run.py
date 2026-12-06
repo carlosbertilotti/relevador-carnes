@@ -34,13 +34,13 @@ from scrapers.dia import DiaScraper
 from scrapers.vea import VeaScraper
 from scrapers.changomas import ChangoMasScraper
 # from scrapers.diaexpress import DiaExpressScraper  # activar si querés diferenciar
-from scrapers.maxiconsumo import MaxiconsumoScraper
+# from scrapers.maxiconsumo import MaxiconsumoScraper  # desactivado 06/12/2026
 from scrapers.hiper_libertad import HiperLibertadScraper
 
 # HTML / WooCommerce / custom
 from scrapers.la_anonima import LaAnonimaScraper
 from scrapers.res import ResScraper
-from scrapers.ganadera_las_heras import GanaderaLasHerasScraper
+# from scrapers.ganadera_las_heras import GanaderaLasHerasScraper  # dominio inexistente (06/12/2026)
 from scrapers.josimar import JosimarScraper
 # from scrapers.lo_de_steffano import LoDeSteffanoScraper  # activar con URL real
 
@@ -60,16 +60,18 @@ from scrapers.jumbo_is import JumboIsScraper
 
 # Carnicerías premium con $/kg explícito
 from scrapers.el_origen import ElOrigenScraper
-from scrapers.beef_club import BeefClubScraper
+# from scrapers.beef_club import BeefClubScraper  # web vacía desde el 23/10/2026
 from scrapers.justino import JustinoScraper
 
 # Córdoba
 from scrapers.en_carne_propia import EnCarnePropiaScraper
 from scrapers.cordiez import CordiezScraper
-from scrapers.la_senalada import LaSenaladaScraper
+# from scrapers.la_senalada import LaSenaladaScraper  # 404 desde el 13/10/2026
 
 # Precios propios (Supabase Midia)
 from scrapers.eq_carnes import EqCarnesScraper
+from scrapers.super_mami import SuperMamiScraper
+from scrapers.pedix_cordoba import CarnelandiaScraper, LaCabanaScraper, SecretosDeCampoScraper
 
 # Benchmark
 from scrapers.ipcva import IpcvaScraper
@@ -82,55 +84,60 @@ from alertas import detectar_y_notificar_alertas
 
 
 SCRAPERS = {
-    # ─── Fuente principal: SEPA oficial (cubre ~50 cadenas) ───
+    # 06/12/2026: arreglo de fuentes. Ojo: --todos (lo que corre Actions) corre TODO este dict e ignora
+    # SCRAPERS_DEFAULT; para que algo no corra en Actions hay que sacarlo de acá.
+
+    # ─── Fuente oficial: SEPA (~50 cadenas). Desde Actions el ZIP a veces da 403: ese día falla solo ───
     "sepa":         SepaScraper,
 
-    # ─── VTEX intelligent-search (API nueva, 20+ cortes c/u) ───
+    # ─── VTEX intelligent-search: $/kg = Price (sin dividir por unitMultiplier), solo con stock ───
     "vea":          VeaIsScraper,
     "disco":        DiscoIsScraper,
     "changomas":    ChangoMasIsScraper,
     "jumbo":        JumboIsScraper,
-
-    # ─── HTML scrapers (cuando la API VTEX da 0) ───
-    "carrefour_html": CarrefourHtmlScraper,
-    "jumbo_html":     JumboHtmlScraper,
-    "dia_html":       DiaHtmlScraper,
-
-    # ─── HTML / WooCommerce / custom ───
-    "la_anonima":   LaAnonimaScraper,
-    "las_heras":    GanaderaLasHerasScraper,
-    "res":          ResScraper,
-    "el_origen":    ElOrigenScraper,
-    "beef_club":    BeefClubScraper,
-    "justino":      JustinoScraper,
-    "la_senalada":  LaSenaladaScraper,
-    "en_carne_propia": EnCarnePropiaScraper,
-    "cordiez":      CordiezScraper,
-    "josimar":      JosimarScraper,
-
-    # ─── VTEX API vieja (rota, dejada por si revive; usar las _is en su lugar) ───
-    "coto_old":     CotoScraper,
     "carrefour":    CarrefourScraper,
     "dia":          DiaScraper,
-    "maxiconsumo":  MaxiconsumoScraper,
-    "hiper_libertad": HiperLibertadScraper,
+    "josimar":      JosimarScraper,          # VTEX IO (no es WooCommerce)
+
+    # ─── Otras cadenas ───
+    "coto":         CotoScraper,             # Endeca JSON de cotodigital
+    "la_anonima":   LaAnonimaScraper,        # sucursal fija (Comodoro)
+    "hiper_libertad": HiperLibertadScraper,  # hoy «La Anónima Córdoba» (ex Hiper Libertad, sucursal 178)
+
+    # ─── Carnicerías / premium ───
+    "res":          ResScraper,
+    "el_origen":    ElOrigenScraper,
+    "justino":      JustinoScraper,
+    "en_carne_propia": EnCarnePropiaScraper,
+    "cordiez":      CordiezScraper,
+
+    # ─── Córdoba (06/12/2026): supermercado regional y carnicerías con catálogo en Pedix ───
+    "super_mami":   SuperMamiScraper,
+    "carnelandia":  CarnelandiaScraper,
+    "la_cabana":    LaCabanaScraper,
+    "secretos_de_campo": SecretosDeCampoScraper,
 
     # ─── Precios propios ───
     "eq":           EqCarnesScraper,
 
     # ─── Benchmark ───
     "ipcva":        IpcvaScraper,
+
+    # ─── Fuera de la corrida (archivos guardados, por si vuelven) ───
+    # "carrefour_html" / "dia_html" / "jumbo_html": respaldo HTML; con --todos duplicaban a carrefour/dia/jumbo
+    #     con el mismo nombre y pisaban la fila de corridas.
+    # "beef_club": la web responde vacía desde el 23/10. "la_senalada": 404 desde el 13/10.
+    # "las_heras": el dominio no existe. "maxiconsumo": no vende carne online / 404.
 }
 
-# Subset por defecto: los confiables que devuelven data hoy.
-# SEPA cubre ~50 cadenas (cuando el host del gobierno está online);
-# vea/disco/changomas/jumbo vía intelligent-search; res premium; dia_html/carrefour_html.
+# Subset por defecto (run.py sin flags): los que devuelven datos hoy.
 SCRAPERS_DEFAULT = [
     "sepa",
-    "vea", "disco", "changomas", "jumbo",
-    "dia_html", "carrefour_html",
-    "res", "el_origen", "beef_club", "justino", "la_senalada",
+    "vea", "disco", "changomas", "jumbo", "carrefour", "dia", "josimar",
+    "coto", "la_anonima", "hiper_libertad",
+    "res", "el_origen", "justino",
     "en_carne_propia", "cordiez",
+    "super_mami", "carnelandia", "la_cabana", "secretos_de_campo",
     "eq", "ipcva",
 ]
 

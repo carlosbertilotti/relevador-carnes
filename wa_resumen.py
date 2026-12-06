@@ -29,7 +29,7 @@ log = logging.getLogger(__name__)
 WA_ENDPOINT = "https://cartera-app.vercel.app/api/whatsapp/send"
 
 # Fuentes con locales en Córdoba: se marcan con 📍 en el resumen
-CORDOBA = {"Cordiez", "En Carne Propia"}
+CORDOBA = {"Cordiez", "En Carne Propia", "La Anónima Córdoba", "Super MaMi", "Carnelandia", "La Cabaña", "Secretos de Campo"}
 
 SECCIONES_ORDEN = [
     ("trasero_noble", "🥩 TRASERO NOBLE"),

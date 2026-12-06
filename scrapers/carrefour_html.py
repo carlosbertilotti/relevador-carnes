@@ -1,4 +1,5 @@
-"""Carrefour vía HTML scraping (respaldo cuando la API VTEX devuelve 0)."""
+"""Carrefour vía HTML de la categoría (respaldo; preferir carrefour.CarrefourScraper,
+intelligent-search, que trae la góndola completa y no solo la primera página)."""
 from .vtex_html_base import VTEXHtmlScraper
 
 

@@ -145,10 +145,10 @@ with st.sidebar:
     st.header("⚡ Control")
 
     SCRAPERS_DISPONIBLES = [
-        "sepa", "carrefour_html", "jumbo_html", "dia_html",
-        "la_anonima", "las_heras", "res", "josimar",
-        "coto", "carrefour", "dia", "vea", "changomas",
-        "jumbo", "disco", "maxiconsumo", "ipcva",
+        "sepa", "vea", "disco", "changomas", "jumbo", "carrefour", "dia", "josimar",
+        "coto", "la_anonima", "hiper_libertad", "res", "el_origen", "justino",
+        "en_carne_propia", "cordiez", "super_mami", "carnelandia", "la_cabana",
+        "secretos_de_campo", "eq", "ipcva",
     ]
     seleccion = st.multiselect(
         "Scrapers a correr",

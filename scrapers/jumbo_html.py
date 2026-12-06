@@ -1,4 +1,4 @@
-"""Jumbo vía HTML scraping."""
+"""Jumbo vía HTML de la categoría (respaldo; preferir jumbo_is.JumboIsScraper)."""
 from .vtex_html_base import VTEXHtmlScraper
 
 

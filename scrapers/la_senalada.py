@@ -12,11 +12,19 @@ datos ya vienen en el HTML:
 Se vende por kg (el selector de cantidad pide peso en kg). El precio de
 lista es "price"; el del título es con descuento por efectivo (~10% menos).
 Tomamos el de lista para comparar parejo con el resto de las fuentes.
+
+ESTADO dic-2026: desde el 12/10/2026 el dominio (con y sin www, y también
+lasenaladacarnes.site123.me) muestra la página genérica de Site123 "You're
+almost done! ... is now pointing to our system" con HTTP 404: el dominio
+quedó desconectado del sitio (plan vencido o sitio dado de baja). No se
+encontró web nueva. Si vuelve a estar online, revisar URL y regex.
 """
 import html as htmllib
 import logging
 import re
 from datetime import datetime
+
+import httpx
 
 from .base import ScraperBase, PrecioRelevado, ScraperError
 from normalizador import normalizar
@@ -39,7 +47,16 @@ class LaSenaladaScraper(ScraperBase):
     min_cortes_esperados = 10
 
     async def relevar(self) -> list[PrecioRelevado]:
-        raw = await self.get_html(URL)
+        try:
+            raw = await self.get_html(URL)
+        except httpx.HTTPStatusError as e:
+            txt = (e.response.text if e.response is not None else "").lower()
+            if "almost done" in txt or "pointing to our system" in txt:
+                raise ScraperError(
+                    "La Señalada: el dominio muestra la página de Site123 "
+                    "\"You're almost done!\" (dominio desconectado, la tienda no "
+                    "está publicada)") from e
+            raise
         h = htmllib.unescape(raw)
 
         precios: dict[str, float] = {}

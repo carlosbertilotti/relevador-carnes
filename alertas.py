@@ -28,6 +28,14 @@ from storage import obtener_ultimo_relevamiento, obtener_relevamiento_anterior
 
 log = logging.getLogger(__name__)
 
+# 06/12/2026: arreglo de los scrapers (las bases VTEX dividían el $/kg por unitMultiplier y no filtraban stock;
+# fuentes nuevas o reescritas). La primera corrida con el arreglo NO se compara contra la anterior: saldrían
+# variaciones falsas de ±50-150% («el ojo de bife bajó 50% en Disco»). Solo se comparan las fuentes cuyo
+# método no cambió.
+ULTIMA_FECHA_METODO_VIEJO = "2026-12-06"
+SIN_CAMBIO_DE_METODO = {"En Carne Propia", "El Origen", "RES", "IPCVA (referencia)",
+                        "EQ Minorista 🏠", "EQ Mayorista 🏠"}
+
 
 def _agrupar(precios):
     bucket = defaultdict(lambda: defaultdict(list))
@@ -48,10 +56,14 @@ def detectar_alertas(umbral_pct: float = 5.0) -> list[dict]:
 
     act = _agrupar(actual)
     ant = _agrupar(anterior)
+    cruza_cambio = (str(anterior[0]["fecha"])[:10] <= ULTIMA_FECHA_METODO_VIEJO
+                    < str(actual[0]["fecha"])[:10])
 
     alertas = []
     for corte, carns in act.items():
         for carn, p_act in carns.items():
+            if cruza_cambio and carn not in SIN_CAMBIO_DE_METODO:
+                continue
             p_ant = ant.get(corte, {}).get(carn)
             if not p_ant or p_ant <= 0:
                 continue

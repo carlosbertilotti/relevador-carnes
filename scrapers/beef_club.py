@@ -47,6 +47,13 @@ class BeefClubScraper(ScraperBase):
 
     async def relevar(self) -> list[PrecioRelevado]:
         html = await self.get_html(URL)
+        if not html.strip():
+            # Visto desde el 22/10/2026: todas las páginas HTML (home, categorías,
+            # productos) responden HTTP 200 con cuerpo vacío, también en un
+            # navegador común. Solo funcionan sitemap.xml y las imágenes.
+            raise ScraperError(
+                "Beef Club: el sitio responde 200 con página vacía (0 bytes); "
+                "la web está caída del lado de ellos, no es un cambio de HTML")
         soup = BeautifulSoup(html, "lxml")
         ahora = datetime.now()
         vistos: set[str] = set()
