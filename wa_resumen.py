@@ -217,15 +217,14 @@ def cambios_del_dia(umbral_pct: float = UMBRAL_PCT, db_path=None) -> dict:
         hoy, ant = fechas
         marcas = ",".join("?" * len(NO_COMPITEN))
         pares = con.execute(f"""
-            SELECT h.carniceria, h.corte_normalizado AS corte, COUNT(*) AS n,
-                   AVG(a.precio_kg) AS p_ant, AVG(h.precio_kg) AS p_hoy
+            SELECT h.carniceria, h.corte_normalizado AS corte,
+                   a.precio_kg AS p_ant, h.precio_kg AS p_hoy
             FROM precios h
             JOIN precios a ON a.fecha = ? AND a.carniceria = h.carniceria
                           AND a.corte_original = h.corte_original
                           AND a.corte_normalizado = h.corte_normalizado
             WHERE h.fecha = ? AND h.segmento NOT IN ({marcas})
               AND a.precio_kg > 0 AND h.precio_kg > 0
-            GROUP BY h.carniceria, h.corte_normalizado
         """, (ant, hoy, *NO_COMPITEN)).fetchall()
         # Precios de hoy por corte, para ubicar a EQ frente a la competencia
         hoy_rows = con.execute("""
@@ -245,8 +244,23 @@ def cambios_del_dia(umbral_pct: float = UMBRAL_PCT, db_path=None) -> dict:
         else:
             competencia[r["corte"]][r["carniceria"]] = r["p"]
 
-    cambios = []
+    # 06/12/2026 (revisión): el tope va PRODUCTO por producto, antes de promediar.
+    # Si no, un producto que salta al doble por error de carga (9.999 → 19.998) se
+    # diluye en el promedio del corte y aparece como una suba "real" de 10-30 %.
+    grupos: dict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
+    # El tope es simétrico (por cociente): el mismo error de vuelta es una "baja" a
+    # la mitad (−50 %), que con un tope en % solo de subida se colaba.
+    tope_x = 1 + TOPE_PCT / 100
     for r in pares:
+        if max(r["p_hoy"] / r["p_ant"], r["p_ant"] / r["p_hoy"]) > tope_x:
+            continue
+        grupos[(r["carniceria"], r["corte"])].append((r["p_ant"], r["p_hoy"]))
+
+    cambios = []
+    for (carniceria, corte), ps in grupos.items():
+        r = {"carniceria": carniceria, "corte": corte,
+             "p_ant": sum(x[0] for x in ps) / len(ps),
+             "p_hoy": sum(x[1] for x in ps) / len(ps)}
         if cruza_cambio and r["carniceria"] not in SIN_CAMBIO_DE_METODO:
             continue
         pct = (r["p_hoy"] - r["p_ant"]) / r["p_ant"] * 100
@@ -446,8 +460,16 @@ def enviar_imagen(png: Path, leyenda: str) -> bool:
                 timeout=60,
             )
             r.raise_for_status()
-            log.info("📱 Imagen de cambios enviada al bot")
-            return True
+            # 06/12/2026 (revisión): el bot contesta 200 con ok:false cuando la
+            # imagen no salió; ahí hay que caer al respaldo, no darla por enviada.
+            try:
+                entregada = r.json().get("ok") is not False
+            except Exception:
+                entregada = True
+            if entregada:
+                log.info("📱 Imagen de cambios enviada al bot")
+                return True
+            log.error("📱 El bot no pudo entregar la imagen: va por sendPhoto")
         except Exception as e:
             log.error(f"📱 Falló envío de la imagen al bot: {e}")
     return _enviar_foto_telegram(png, leyenda)
