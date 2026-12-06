@@ -249,8 +249,13 @@ def enviar_telegram(texto: str | None = None, analisis_ia: str | None = None) ->
 
 def notificar_todo(paths_reportes: dict[str, Path],
                    paths_graficos: dict[str, Path] | None = None,
-                   analisis_ia: str | None = None) -> dict:
-    """Notifica por email + Telegram y devuelve link de WhatsApp para hacer click."""
+                   analisis_ia: str | None = None,
+                   resumen_telegram: bool = True) -> dict:
+    """Notifica por email + Telegram y devuelve link de WhatsApp para hacer click.
+
+    06/12/2026: con resumen_telegram=False no va el resumen de texto por Telegram (el resumen
+    diario es la imagen de wa_resumen.enviar_cambios); el análisis, si hay, sale como siempre.
+    """
     resultado = {"email_enviado": False, "telegram_enviado": False, "wa_link": None}
 
     if config.email_configurado():
@@ -261,7 +266,10 @@ def notificar_todo(paths_reportes: dict[str, Path],
         log.info("📧 Email omitido: configurar SMTP_* en .env para activar")
 
     if config.telegram_configurado():
-        resultado["telegram_enviado"] = enviar_telegram(analisis_ia=analisis_ia)
+        if resumen_telegram:
+            resultado["telegram_enviado"] = enviar_telegram(analisis_ia=analisis_ia)
+        elif analisis_ia:
+            resultado["telegram_enviado"] = enviar_telegram(texto="", analisis_ia=analisis_ia)
 
     if config.whatsapp_configurado():
         try:

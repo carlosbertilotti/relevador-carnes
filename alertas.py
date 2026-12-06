@@ -158,7 +158,8 @@ def whatsapp_link_alerta(texto: str) -> str | None:
     return f"https://wa.me/{config.WHATSAPP_NUMERO}?text={urllib.parse.quote(texto)}"
 
 
-def detectar_y_notificar_alertas(umbral_pct: float = 5.0) -> dict:
+def detectar_y_notificar_alertas(umbral_pct: float = 5.0, telegram: bool = True) -> dict:
+    # 06/12/2026: telegram=False cuando esas variaciones ya salen en la imagen diaria (wa_resumen.enviar_cambios)
     alertas = detectar_alertas(umbral_pct)
     if not alertas:
         log.info("Sin alertas (todo dentro del umbral).")
@@ -167,7 +168,7 @@ def detectar_y_notificar_alertas(umbral_pct: float = 5.0) -> dict:
     log.info(f"🚨 {len(alertas)} alertas detectadas (>= {umbral_pct}% de variación)")
     texto = formatear_alertas(alertas)
     email_ok = enviar_alerta_email(texto)
-    telegram_ok = enviar_telegram(texto)
+    telegram_ok = enviar_telegram(texto) if telegram else False
     wa_link = whatsapp_link_alerta(texto)
     if wa_link:
         log.info(f"   wa.me listo: {wa_link[:80]}...")

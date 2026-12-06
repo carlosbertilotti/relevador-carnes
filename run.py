@@ -273,15 +273,18 @@ async def main_async(args):
 
     if not args.no_alertas:
         log.info("🚨 Detectando alertas (variaciones >5%)...")
-        detectar_y_notificar_alertas(umbral_pct=5.0)
+        # 06/12/2026: sin Telegram; las mismas variaciones van en la imagen de abajo (un solo mensaje)
+        detectar_y_notificar_alertas(umbral_pct=5.0, telegram=False)
 
     if not args.no_notif:
         try:
-            from wa_resumen import enviar_resumen_whatsapp
-            log.info("📱 Enviando resumen completo al WhatsApp...")
-            enviar_resumen_whatsapp()
+            # 06/12/2026: en vez del texto largo va UNA imagen con lo que cambió ±5 % (y dónde
+            # queda EQ). Si nada se movió, no se manda nada. Lo completo sigue en latest.json / PDF.
+            from wa_resumen import enviar_cambios
+            log.info("📱 Enviando la imagen de lo que cambió...")
+            enviar_cambios(umbral_pct=5.0)
         except Exception as e:
-            log.warning(f"📱 Resumen WhatsApp falló (sigo sin él): {e}")
+            log.warning(f"📱 Imagen de cambios falló (sigo sin ella): {e}")
 
     analisis_ia = None
     if not args.no_ia:
@@ -297,7 +300,8 @@ async def main_async(args):
 
     if not args.no_notif:
         log.info("─" * 60)
-        notificar_todo(paths, paths_graficos, analisis_ia=analisis_ia)
+        # 06/12/2026: sin el resumen de texto por Telegram (sería un segundo resumen); el análisis sigue igual
+        notificar_todo(paths, paths_graficos, analisis_ia=analisis_ia, resumen_telegram=False)
 
     if fallidos:
         log.warning(f"⚠️  {len(fallidos)} scraper(s) fallaron:")
