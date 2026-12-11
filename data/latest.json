@@ -1,7 +1,7 @@
 {
-  "ultima_corrida": "2026-12-10",
-  "anterior": "2026-12-09",
-  "generado": "2026-12-10T12:06:50.334643+00:00",
+  "ultima_corrida": "2026-12-11",
+  "anterior": "2026-12-10",
+  "generado": "2026-12-11T12:02:36.747586+00:00",
   "carnicerias": [
     "Carnelandia",
     "Carrefour",
@@ -13,6 +13,7 @@
     "EQ Minorista 🏠",
     "El Origen",
     "En Carne Propia",
+    "IPCVA (referencia)",
     "Josimar",
     "Jumbo",
     "Justino",
@@ -46,22 +47,22 @@
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
-          "carniceria": "Disco",
-          "precio_kg": 10499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 10499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
           "carniceria": "Jumbo",
           "precio_kg": 10499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
           "carniceria": "Disco",
+          "precio_kg": 10499.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 10499.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Jumbo",
           "precio_kg": 10499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
@@ -75,8 +76,8 @@
     "asado": {
       "mejor_precio": 9599.0,
       "mejor_carniceria": "Coto",
-      "promedio": 20046.07,
-      "variacion_pct": -1.2,
+      "promedio": 20420.57,
+      "variacion_pct": 1.9,
       "precios": [
         {
           "carniceria": "Coto",
@@ -87,6 +88,11 @@
           "carniceria": "ChangoMás",
           "precio_kg": 10499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 12029.0,
+          "url": "https://www.jumbo.com.ar/asado-de-novillito-gondola-bandeja/p"
         },
         {
           "carniceria": "ChangoMás",
@@ -112,19 +118,14 @@
           "carniceria": "Carrefour",
           "precio_kg": 12990.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 12990.0,
-          "url": "https://www.carrefour.com.ar/asado-de-novillo-x-kg-6631/p"
         }
       ]
     },
     "bife_ancho": {
       "mejor_precio": 14999.0,
       "mejor_carniceria": "Coto",
-      "promedio": 30198.24,
-      "variacion_pct": -0.6,
+      "promedio": 30470.33,
+      "variacion_pct": 0.9,
       "precios": [
         {
           "carniceria": "Coto",
@@ -143,13 +144,13 @@
         },
         {
           "carniceria": "Carrefour",
-          "precio_kg": 16900.0,
-          "url": "https://www.carrefour.com.ar/bife-ancho-de-novillito-x-kg-678557/p"
+          "precio_kg": 16700.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
           "carniceria": "Carrefour",
-          "precio_kg": 17300.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+          "precio_kg": 16900.0,
+          "url": "https://www.carrefour.com.ar/bife-ancho-de-novillito-x-kg-678557/p"
         },
         {
           "carniceria": "Carrefour",
@@ -171,8 +172,8 @@
     "bife_angosto": {
       "mejor_precio": 16499.0,
       "mejor_carniceria": "Coto",
-      "promedio": 27761.81,
-      "variacion_pct": -0.2,
+      "promedio": 27774.52,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Coto",
@@ -207,12 +208,12 @@
         {
           "carniceria": "Carrefour",
           "precio_kg": 18500.0,
-          "url": "https://www.carrefour.com.ar/bife-angosto-de-novillito-x-kg-678558/p"
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
-          "carniceria": "ChangoMás",
-          "precio_kg": 18699.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+          "carniceria": "Carrefour",
+          "precio_kg": 18500.0,
+          "url": "https://www.carrefour.com.ar/bife-angosto-de-novillito-x-kg-678558/p"
         }
       ]
     },
@@ -260,11 +261,26 @@
       ]
     },
     "bola_lomo": {
-      "mejor_precio": 16590.0,
-      "mejor_carniceria": "La Anónima",
-      "promedio": 19452.44,
-      "variacion_pct": 0.2,
+      "mejor_precio": 13999.0,
+      "mejor_carniceria": "Coto",
+      "promedio": 18875.64,
+      "variacion_pct": -3.0,
       "precios": [
+        {
+          "carniceria": "Coto",
+          "precio_kg": 13999.0,
+          "url": "https://www.coto.com.ar/productos/bola-de-lomo-estancias-coto-x-kg/_/A-00047993-00047993-200"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 14889.0,
+          "url": "https://www.masonline.com.ar/bola-de-lomo-feteada-de-novillito-x-600-gr/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 14889.0,
+          "url": "https://www.masonline.com.ar/bola-de-lomo-feteada-de-novillito-x-500-gr/p"
+        },
         {
           "carniceria": "La Anónima",
           "precio_kg": 16590.0,
@@ -289,29 +305,14 @@
           "carniceria": "Carrefour",
           "precio_kg": 17490.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 17490.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 17499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 17499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         }
       ]
     },
     "colita_cuadril": {
       "mejor_precio": 18890.0,
       "mejor_carniceria": "La Anónima",
-      "promedio": 27599.44,
-      "variacion_pct": -0.3,
+      "promedio": 28141.28,
+      "variacion_pct": 2.0,
       "precios": [
         {
           "carniceria": "La Anónima",
@@ -356,16 +357,11 @@
       ]
     },
     "cuadril": {
-      "mejor_precio": 17999.0,
-      "mejor_carniceria": "Disco",
-      "promedio": 22057.39,
-      "variacion_pct": 0.0,
+      "mejor_precio": 18499.0,
+      "mejor_carniceria": "Coto",
+      "promedio": 22179.8,
+      "variacion_pct": 0.6,
       "precios": [
-        {
-          "carniceria": "Disco",
-          "precio_kg": 17999.0,
-          "url": "https://www.disco.com.ar/cuadril-trozo-novillito-3/p"
-        },
         {
           "carniceria": "Coto",
           "precio_kg": 18499.0,
@@ -400,14 +396,19 @@
           "carniceria": "ChangoMás",
           "precio_kg": 20000.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 20600.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         }
       ]
     },
     "entrana": {
       "mejor_precio": 9500.0,
       "mejor_carniceria": "Coto",
-      "promedio": 29381.32,
-      "variacion_pct": -3.5,
+      "promedio": 27949.36,
+      "variacion_pct": -4.9,
       "precios": [
         {
           "carniceria": "Coto",
@@ -422,6 +423,11 @@
         {
           "carniceria": "ChangoMás",
           "precio_kg": 12999.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 13200.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
@@ -443,25 +449,15 @@
           "carniceria": "Coto",
           "precio_kg": 22499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 22499.0,
-          "url": "https://www.coto.com.ar/productos/entraña-estancias-coto-x-kg/_/A-00047982-00047982-200"
         }
       ]
     },
     "falda": {
       "mejor_precio": 6990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 12719.79,
-      "variacion_pct": 0.2,
+      "promedio": 12736.04,
+      "variacion_pct": 0.1,
       "precios": [
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 6990.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
         {
           "carniceria": "Carrefour",
           "precio_kg": 6990.0,
@@ -478,14 +474,19 @@
           "url": "https://www.coto.com.ar/productos/falda-x-kg/_/A-00041392-00041392-200"
         },
         {
+          "carniceria": "Carrefour",
+          "precio_kg": 7445.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
           "carniceria": "Coto",
           "precio_kg": 7999.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
-          "carniceria": "Jumbo",
+          "carniceria": "Disco",
           "precio_kg": 8145.0,
-          "url": "https://www.jumbo.com.ar/falda-novillito/p"
+          "url": "https://www.disco.com.ar/falda-novillito/p"
         },
         {
           "carniceria": "Carrefour",
@@ -530,8 +531,8 @@
     "lomo": {
       "mejor_precio": 20000.0,
       "mejor_carniceria": "ChangoMás",
-      "promedio": 34563.82,
-      "variacion_pct": -4.0,
+      "promedio": 34739.18,
+      "variacion_pct": 0.5,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -578,13 +579,18 @@
     "matambre": {
       "mejor_precio": 11999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 19737.85,
-      "variacion_pct": -0.0,
+      "promedio": 19318.62,
+      "variacion_pct": -2.1,
       "precios": [
         {
           "carniceria": "Vea",
           "precio_kg": 11999.0,
           "url": "https://www.vea.com.ar/matambre-5/p"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 12990.0,
+          "url": "https://www.carrefour.com.ar/matambre-x-kg-57156/p"
         },
         {
           "carniceria": "La Anónima",
@@ -615,24 +621,34 @@
           "carniceria": "Coto",
           "precio_kg": 15499.0,
           "url": "https://www.coto.com.ar/productos/matambre-estancias-coto-x-kg/_/A-00047996-00047996-200"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 15590.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         }
       ]
     },
     "nalga": {
       "mejor_precio": 15499.0,
       "mejor_carniceria": "Coto",
-      "promedio": 22017.03,
-      "variacion_pct": -0.1,
+      "promedio": 21625.26,
+      "variacion_pct": -1.8,
       "precios": [
         {
           "carniceria": "Coto",
           "precio_kg": 15499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Coto",
+          "precio_kg": 15499.0,
+          "url": "https://www.coto.com.ar/productos/nalga-estancias-coto-x-kg/_/A-00047991-00047991-200"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 16889.0,
+          "url": "https://www.masonline.com.ar/nalga-feteada-1kg/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 16889.0,
+          "url": "https://www.masonline.com.ar/nalga-feteada-de-novillito-x-600-gr-2/p"
         },
         {
           "carniceria": "ChangoMás",
@@ -653,34 +669,24 @@
           "carniceria": "La Anónima",
           "precio_kg": 18190.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 18990.0,
-          "url": "https://www.carrefour.com.ar/nalga-feteada-x-kg-681831/p"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 18990.0,
-          "url": "https://www.carrefour.com.ar/nalga-de-novillo-en-trozo-x-kg-678583/p"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 19499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         }
       ]
     },
     "osobuco": {
       "mejor_precio": 7999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 12411.43,
-      "variacion_pct": -0.9,
+      "promedio": 12345.22,
+      "variacion_pct": -0.5,
       "precios": [
         {
           "carniceria": "Vea",
           "precio_kg": 7999.0,
           "url": "https://www.vea.com.ar/osobuco-novillito/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 7999.0,
+          "url": "https://www.disco.com.ar/osobuco-novillito/p"
         },
         {
           "carniceria": "Coto",
@@ -691,11 +697,6 @@
           "carniceria": "Coto",
           "precio_kg": 9899.0,
           "url": "https://www.coto.com.ar/productos/osobuco-de-garron-x-kg/_/A-00041463-00041463-200"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 9999.0,
-          "url": "https://www.disco.com.ar/osobuco-novillito/p"
         },
         {
           "carniceria": "Jumbo",
@@ -722,8 +723,8 @@
     "paleta": {
       "mejor_precio": 8500.0,
       "mejor_carniceria": "Coto",
-      "promedio": 17004.76,
-      "variacion_pct": 0.3,
+      "promedio": 17133.5,
+      "variacion_pct": 0.8,
       "precios": [
         {
           "carniceria": "Coto",
@@ -748,11 +749,6 @@
         {
           "carniceria": "Coto",
           "precio_kg": 12499.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 12499.0,
           "url": "https://www.coto.com.ar/productos/paleta-del-centro-estancias-coto-x-kg/_/A-00047984-00047984-200"
         },
         {
@@ -764,15 +760,30 @@
           "carniceria": "Carrefour",
           "precio_kg": 13990.0,
           "url": "https://www.carrefour.com.ar/paleta-de-novillo-x-kg-662849/p"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 13990.0,
+          "url": "https://www.carrefour.com.ar/paleta-x-kg-680557/p"
         }
       ]
     },
     "peceto": {
-      "mejor_precio": 18990.0,
-      "mejor_carniceria": "Carrefour",
-      "promedio": 25208.0,
-      "variacion_pct": -0.0,
+      "mejor_precio": 16499.0,
+      "mejor_carniceria": "Vea",
+      "promedio": 24990.7,
+      "variacion_pct": -0.9,
       "precios": [
+        {
+          "carniceria": "Vea",
+          "precio_kg": 16499.0,
+          "url": "https://www.vea.com.ar/peceto-novillito-3/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 16999.0,
+          "url": "https://www.disco.com.ar/peceto-novillito-3/p"
+        },
         {
           "carniceria": "Carrefour",
           "precio_kg": 18990.0,
@@ -782,16 +793,6 @@
           "carniceria": "Carrefour",
           "precio_kg": 18990.0,
           "url": "https://www.carrefour.com.ar/peceto-de-novillito-x-kg-662866/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 19999.0,
-          "url": "https://www.vea.com.ar/peceto-novillito-3/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 19999.0,
-          "url": "https://www.jumbo.com.ar/peceto-novillito-3/p"
         },
         {
           "carniceria": "Cordiez",
@@ -819,7 +820,7 @@
       "mejor_precio": 6999.0,
       "mejor_carniceria": "Coto",
       "promedio": 11715.39,
-      "variacion_pct": -1.9,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Coto",
@@ -866,8 +867,8 @@
     "picada_especial": {
       "mejor_precio": 10990.0,
       "mejor_carniceria": "Toledo",
-      "promedio": 16870.83,
-      "variacion_pct": 0.2,
+      "promedio": 16843.06,
+      "variacion_pct": -0.2,
       "precios": [
         {
           "carniceria": "Toledo",
@@ -885,6 +886,11 @@
           "url": "https://www.coto.com.ar/productos/picada-especial-x-kg/_/A-00069607-00069607-200"
         },
         {
+          "carniceria": "Disco",
+          "precio_kg": 11999.0,
+          "url": "https://www.disco.com.ar/picada-especial/p"
+        },
+        {
           "carniceria": "Carrefour",
           "precio_kg": 12990.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
@@ -893,11 +899,6 @@
           "carniceria": "Carrefour",
           "precio_kg": 12990.0,
           "url": "https://www.carrefour.com.ar/picada-especial-de-novillito-x-kg-678597/p"
-        },
-        {
-          "carniceria": "Jumbo",
-          "precio_kg": 12999.0,
-          "url": "https://www.jumbo.com.ar/picada-especial/p"
         },
         {
           "carniceria": "RES",
@@ -914,12 +915,17 @@
     "roast_beef": {
       "mejor_precio": 11499.0,
       "mejor_carniceria": "ChangoMás",
-      "promedio": 16470.19,
-      "variacion_pct": -0.4,
+      "promedio": 16243.97,
+      "variacion_pct": -1.4,
       "precios": [
         {
           "carniceria": "ChangoMás",
           "precio_kg": 11499.0,
+          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Coto",
+          "precio_kg": 11999.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
@@ -935,11 +941,6 @@
         {
           "carniceria": "Coto",
           "precio_kg": 12999.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 13499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
         },
         {
@@ -962,8 +963,8 @@
     "tapa_asado": {
       "mejor_precio": 10999.0,
       "mejor_carniceria": "ChangoMás",
-      "promedio": 17351.9,
-      "variacion_pct": -0.5,
+      "promedio": 17387.05,
+      "variacion_pct": 0.2,
       "precios": [
         {
           "carniceria": "ChangoMás",
@@ -1011,7 +1012,7 @@
       "mejor_precio": 16990.0,
       "mejor_carniceria": "Carrefour",
       "promedio": 27398.5,
-      "variacion_pct": -0.2,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -1058,13 +1059,18 @@
     "tapa_nalga": {
       "mejor_precio": 12990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 18333.42,
-      "variacion_pct": 0.1,
+      "promedio": 18306.28,
+      "variacion_pct": -0.1,
       "precios": [
         {
           "carniceria": "Carrefour",
           "precio_kg": 12990.0,
           "url": "https://www.carrefour.com.ar/tapa-de-nalga-x-kg-743073/p"
+        },
+        {
+          "carniceria": "Coto",
+          "precio_kg": 13299.0,
+          "url": "https://www.coto.com.ar/productos/tapa-de-nalga-estancias-coto-x-kg/_/A-00048128-00048128-200"
         },
         {
           "carniceria": "Jumbo",
@@ -1095,19 +1101,14 @@
           "carniceria": "Coto",
           "precio_kg": 15499.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
-        {
-          "carniceria": "Coto",
-          "precio_kg": 15499.0,
-          "url": "https://www.coto.com.ar/productos/tapa-de-nalga-estancias-coto-x-kg/_/A-00048128-00048128-200"
         }
       ]
     },
     "tortuguita": {
       "mejor_precio": 14990.0,
       "mejor_carniceria": "Toledo",
-      "promedio": 17324.27,
-      "variacion_pct": 0.0,
+      "promedio": 17133.21,
+      "variacion_pct": -1.1,
       "precios": [
         {
           "carniceria": "Toledo",
@@ -1154,14 +1155,9 @@
     "vacio": {
       "mejor_precio": 17390.0,
       "mejor_carniceria": "La Anónima",
-      "promedio": 24315.48,
-      "variacion_pct": 1.3,
+      "promedio": 24419.93,
+      "variacion_pct": 0.4,
       "precios": [
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 17390.0,
-          "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
-        },
         {
           "carniceria": "La Anónima",
           "precio_kg": 17390.0,
@@ -1196,6 +1192,11 @@
           "carniceria": "ChangoMás",
           "precio_kg": 18999.0,
           "url": "https://datos.produccion.gob.ar/dataset/sepa-precios"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 18999.0,
+          "url": "https://www.jumbo.com.ar/vacio-5/p"
         }
       ]
     }
