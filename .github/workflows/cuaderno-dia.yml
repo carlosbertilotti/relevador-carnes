@@ -4,10 +4,12 @@ name: Cuaderno · Mi día por Telegram
 # la agenda (campus y tareas con hora), qué leer, qué hacer, lo atrasado y un adelanto de mañana.
 # Lee la nube de Cuaderno (Supabase) con la clave de servicio que ya usa el relevamiento y manda con
 # el mismo bot, a un tema propio "Cuaderno" que el bot crea solo dentro de su grupo.
+#
+# ⚠️ SIN `on: schedule` (14/12/26): el scheduler de GitHub lo corría con 8 a 21 h de atraso (el "Mi día"
+# de las 7:30 llegaba a la noche). Ahora lo dispara pg_cron de Supabase Midia (job "cuaderno-dia",
+# '30 10 * * *' = 07:30 AR) vía https://cartera-app.vercel.app/api/cron/gh-dispatch?wf=cuaderno-dia.
 on:
-  schedule:
-    - cron: '30 10 * * *'   # 07:30 de Buenos Aires / Montevideo (UTC-3). GitHub puede atrasarlo unos minutos.
-  workflow_dispatch:        # a mano desde Actions, o cuando Carlos pide "mandame mi día"
+  workflow_dispatch:        # pg_cron vía gh-dispatch, a mano desde Actions, o cuando Carlos pide "mandame mi día"
     inputs:
       dia:
         description: Día a mandar (AAAA-MM-DD; vacío = hoy)
