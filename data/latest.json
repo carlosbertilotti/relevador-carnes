@@ -1,7 +1,7 @@
 {
-  "ultima_corrida": "2026-12-30",
-  "anterior": "2026-12-29",
-  "generado": "2026-12-30T12:03:54.628970+00:00",
+  "ultima_corrida": "2026-12-31",
+  "anterior": "2026-12-30",
+  "generado": "2026-12-31T12:06:22.062084+00:00",
   "carnicerias": [
     "Carrefour",
     "ChangoMás",
@@ -10,11 +10,10 @@
     "Día",
     "EQ Minorista 🏠",
     "El Origen",
+    "En Carne Propia",
     "IPCVA (referencia)",
     "Josimar",
     "Jumbo",
-    "La Anónima",
-    "La Anónima Córdoba",
     "La Cabaña",
     "Secretos de Campo",
     "Vea"
@@ -23,8 +22,8 @@
     "aguja": {
       "mejor_precio": 9999.0,
       "mejor_carniceria": "Cordiez",
-      "promedio": 14512.71,
-      "variacion_pct": 17.0,
+      "promedio": 14357.0,
+      "variacion_pct": -1.1,
       "precios": [
         {
           "carniceria": "Cordiez",
@@ -47,14 +46,14 @@
           "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/l0g9mPdgWe1JIqkw2Af4"
         },
         {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 15000.0,
+          "url": "https://encarnepropia.com.ar/tienda/aguja-parrillera/"
+        },
+        {
           "carniceria": "La Cabaña",
           "precio_kg": 15000.0,
           "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/dyxudTdL1Y0M955144yf"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 16090.0,
-          "url": "https://www.laanonima.com.ar/aguja-fraccionada-fb-meats-kg/art_2600948/"
         },
         {
           "carniceria": "EQ Minorista 🏠",
@@ -66,8 +65,8 @@
     "asado": {
       "mejor_precio": 12990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 24374.93,
-      "variacion_pct": 20.0,
+      "promedio": 24393.63,
+      "variacion_pct": 3.2,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -114,8 +113,8 @@
     "bife_ancho": {
       "mejor_precio": 15900.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 33117.76,
-      "variacion_pct": 9.4,
+      "promedio": 33715.6,
+      "variacion_pct": 1.8,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -138,14 +137,9 @@
           "url": "https://www.vea.com.ar/bife-ancho-novillito-2/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 20000.0,
-          "url": "https://www.laanonima.com.ar/bife-ancho-sin-tapa-feteado-best-kg/art_2544362/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 22907.0,
-          "url": "https://www.laanonima.com.ar/bife-ancho-envasado-al-vacio-estancias-la-anonima-kg/art_0367771/"
+          "carniceria": "ChangoMás",
+          "precio_kg": 19499.0,
+          "url": "https://www.masonline.com.ar/bife-ancho-de-novillito-x-450-gr/p"
         },
         {
           "carniceria": "Disco",
@@ -156,14 +150,19 @@
           "carniceria": "Jumbo",
           "precio_kg": 23215.0,
           "url": "https://www.jumbo.com.ar/bife-ancho-novillito-2/p"
+        },
+        {
+          "carniceria": "Secretos de Campo",
+          "precio_kg": 24500.0,
+          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/5j6A3rWymQf4H543SKgw"
         }
       ]
     },
     "bife_angosto": {
       "mejor_precio": 17400.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 29035.0,
-      "variacion_pct": 2.1,
+      "promedio": 29542.09,
+      "variacion_pct": 1.7,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -186,11 +185,6 @@
           "url": "https://www.josimar.com.ar/bife-angosto-de-novillito-kg/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 20808.0,
-          "url": "https://www.laanonima.com.ar/bife-angosto-con-feteado-best-kg/art_2544350/"
-        },
-        {
           "carniceria": "Disco",
           "precio_kg": 21705.0,
           "url": "https://www.disco.com.ar/bife-angosto-la-hacienda/p"
@@ -204,15 +198,30 @@
           "carniceria": "Disco",
           "precio_kg": 22999.0,
           "url": "https://www.disco.com.ar/bife-de-chorizo-2/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 22999.0,
+          "url": "https://www.jumbo.com.ar/bife-de-chorizo-2/p"
         }
       ]
     },
     "bocado_ancho": {
-      "mejor_precio": 16500.0,
-      "mejor_carniceria": "Secretos de Campo",
-      "promedio": 17850.0,
-      "variacion_pct": -1.1,
+      "mejor_precio": 15000.0,
+      "mejor_carniceria": "En Carne Propia",
+      "promedio": 17066.67,
+      "variacion_pct": -4.4,
       "precios": [
+        {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 15000.0,
+          "url": "https://encarnepropia.com.ar/tienda/oferta-bocado-ancho-x-2kg/"
+        },
+        {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 16000.0,
+          "url": "https://encarnepropia.com.ar/tienda/bocado-ancho/"
+        },
         {
           "carniceria": "Secretos de Campo",
           "precio_kg": 16500.0,
@@ -236,40 +245,25 @@
       ]
     },
     "bola_lomo": {
-      "mejor_precio": 15895.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 19983.86,
-      "variacion_pct": 3.4,
+      "mejor_precio": 16990.0,
+      "mejor_carniceria": "Josimar",
+      "promedio": 19988.6,
+      "variacion_pct": 0.0,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 15895.0,
-          "url": "https://www.laanonima.com.ar/bola-de-lomo-feteada-e-v-best-kg/art_2410187/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 16590.0,
-          "url": "https://www.laanonima.com.ar/bola-de-lomo-feteada-fb-meats-kg/art_2648556/"
-        },
         {
           "carniceria": "Josimar",
           "precio_kg": 16990.0,
           "url": "https://www.josimar.com.ar/bola-de-lomo-de-novillito-kg/p"
         },
         {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 17000.0,
+          "url": "https://encarnepropia.com.ar/tienda/bola-de-lomo/"
+        },
+        {
           "carniceria": "El Origen",
           "precio_kg": 17900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/bola-de-lomo-feteada"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18326.0,
-          "url": "https://www.laanonima.com.ar/bola-de-lomo-feteada-e-v-estancias-la-kg/art_2326670/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18326.0,
-          "url": "https://www.laanonima.com.ar/bola-de-lomo-estancias-la-kg/art_0355240/"
         },
         {
           "carniceria": "EQ Minorista 🏠",
@@ -280,35 +274,30 @@
           "carniceria": "ChangoMás",
           "precio_kg": 20199.0,
           "url": "https://www.masonline.com.ar/bola-de-lomo-feteada-de-novillito-x-600-gr/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 20499.0,
+          "url": "https://www.masonline.com.ar/bola-de-lomo-feteada-de-novillito-x-500-gr/p"
+        },
+        {
+          "carniceria": "La Cabaña",
+          "precio_kg": 20500.0,
+          "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/c5SgVFXZUaNv6eJ72lMr"
+        },
+        {
+          "carniceria": "Secretos de Campo",
+          "precio_kg": 21800.0,
+          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/FrXhe8v2P7yaCNjbrGyh"
         }
       ]
     },
     "colita_cuadril": {
-      "mejor_precio": 16190.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 26123.7,
-      "variacion_pct": -5.6,
+      "mejor_precio": 18999.0,
+      "mejor_carniceria": "Vea",
+      "promedio": 27754.35,
+      "variacion_pct": 6.2,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 16190.0,
-          "url": "https://www.laanonima.com.ar/colita-de-cuadril-envasado-al-vacio-fb-meats-kg/art_2781852/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18402.0,
-          "url": "https://www.laanonima.com.ar/colita-de-cuadril-e-v-best-kg/art_2362417/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 18890.0,
-          "url": "https://www.laanonima.com.ar/colita-de-cuadril-envasado-al-vacio-fb-meats-kg/art_2781852/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 18890.0,
-          "url": "https://www.laanonima.com.ar/colita-de-cuadril-fb-meats-kg/art_2781840/"
-        },
         {
           "carniceria": "Vea",
           "precio_kg": 18999.0,
@@ -328,24 +317,39 @@
           "carniceria": "Jumbo",
           "precio_kg": 18999.0,
           "url": "https://www.jumbo.com.ar/colita-de-cuadril-vacuna-envasada-al-vacio/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 19999.0,
+          "url": "https://www.masonline.com.ar/colita-de-cuadril-novillito-x-1-2-kg/p"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 21990.0,
+          "url": "https://www.carrefour.com.ar/colita-de-cuadril-x-kg-743069/p"
+        },
+        {
+          "carniceria": "Secretos de Campo",
+          "precio_kg": 22500.0,
+          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/WdccVCHs5sgVV68d73V4"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 22900.0,
+          "url": "https://www.carrefour.com.ar/colita-de-cuadril-de-novillito-x-kg-57446/p"
         }
       ]
     },
     "cuadril": {
       "mejor_precio": 18999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 22537.82,
-      "variacion_pct": 4.6,
+      "promedio": 21933.47,
+      "variacion_pct": 1.4,
       "precios": [
         {
           "carniceria": "Vea",
           "precio_kg": 18999.0,
           "url": "https://www.vea.com.ar/cuadril-trozo-novillito-3/p"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 19312.0,
-          "url": "https://www.laanonima.com.ar/cuadril-feteado-fraccionado-best-kg/art_2505940/"
         },
         {
           "carniceria": "Carrefour",
@@ -373,6 +377,11 @@
           "url": "https://diaonline.supermercadosdia.com.ar/churrasco-cuadril-dia-x-kg-286954/p"
         },
         {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21299.0,
+          "url": "https://www.masonline.com.ar/cuadril-churrasco-de-novillito-x-650-gr/p"
+        },
+        {
           "carniceria": "Día",
           "precio_kg": 21300.0,
           "url": "https://diaonline.supermercadosdia.com.ar/cuadril-de-novillito-en-churrasco-envasado-al-vacio-x-1-kg-163846/p"
@@ -382,8 +391,8 @@
     "entrana": {
       "mejor_precio": 14000.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 33995.18,
-      "variacion_pct": 18.3,
+      "promedio": 34577.82,
+      "variacion_pct": 1.7,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -401,11 +410,6 @@
           "url": "https://www.disco.com.ar/entrana-novillito/p"
         },
         {
-          "carniceria": "La Anónima",
-          "precio_kg": 28290.0,
-          "url": "https://www.laanonima.com.ar/entrana-e-v-estancias-la-kg/art_2064777/"
-        },
-        {
           "carniceria": "Secretos de Campo",
           "precio_kg": 30000.0,
           "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/3XOvt08RtfzsS4YmdliJ"
@@ -421,6 +425,11 @@
           "url": "https://diaonline.supermercadosdia.com.ar/entrana-de-novillito-envasado-al-vacio-x-1-kg-90347/p"
         },
         {
+          "carniceria": "ChangoMás",
+          "precio_kg": 34699.0,
+          "url": "https://www.masonline.com.ar/entrana-de-novillito-1-2-kg/p"
+        },
+        {
           "carniceria": "Josimar",
           "precio_kg": 34990.0,
           "url": "https://www.josimar.com.ar/filet-de-entrana-de-novillito-kg/p"
@@ -430,8 +439,8 @@
     "falda": {
       "mejor_precio": 7905.0,
       "mejor_carniceria": "Vea",
-      "promedio": 13898.06,
-      "variacion_pct": 9.2,
+      "promedio": 14461.27,
+      "variacion_pct": 4.1,
       "precios": [
         {
           "carniceria": "Vea",
@@ -444,11 +453,6 @@
           "url": "https://www.disco.com.ar/falda-novillito/p"
         },
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 8145.0,
-          "url": "https://www.jumbo.com.ar/falda-novillito/p"
-        },
-        {
           "carniceria": "Josimar",
           "precio_kg": 8990.0,
           "url": "https://www.josimar.com.ar/falda-de-novillito-kg/p"
@@ -459,9 +463,9 @@
           "url": "https://diaonline.supermercadosdia.com.ar/falda-parrillera-x-kg-125302/p"
         },
         {
-          "carniceria": "La Anónima",
-          "precio_kg": 9990.0,
-          "url": "https://www.laanonima.com.ar/falda-con-hueso-fb-meats-kg/art_3366509/"
+          "carniceria": "En Carne Propia",
+          "precio_kg": 12500.0,
+          "url": "https://encarnepropia.com.ar/tienda/oferta-falda-x-2kg/"
         },
         {
           "carniceria": "Secretos de Campo",
@@ -469,22 +473,32 @@
           "url": "https://secretos-de-campo.pedix.app/categoria/EdpV3Z8YiO5oXp1cMuk6/producto/AejKPatXKlBjMWMO4Pvd"
         },
         {
-          "carniceria": "Jumbo",
-          "precio_kg": 13815.0,
-          "url": "https://www.jumbo.com.ar/falda-novillito-especial/p"
+          "carniceria": "En Carne Propia",
+          "precio_kg": 14000.0,
+          "url": "https://encarnepropia.com.ar/tienda/producto-09/"
+        },
+        {
+          "carniceria": "Secretos de Campo",
+          "precio_kg": 14500.0,
+          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/Yrpv9aqoQVmBlKLyzpmX"
         }
       ]
     },
     "jamon_cuadrado": {
       "mejor_precio": 20000.0,
       "mejor_carniceria": "La Cabaña",
-      "promedio": 20900.0,
-      "variacion_pct": -4.0,
+      "promedio": 20766.67,
+      "variacion_pct": -0.6,
       "precios": [
         {
           "carniceria": "La Cabaña",
           "precio_kg": 20000.0,
           "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/kUNQGmTnHkO5juH5FXPE"
+        },
+        {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 20500.0,
+          "url": "https://encarnepropia.com.ar/tienda/jamon-cuadrado/"
         },
         {
           "carniceria": "Secretos de Campo",
@@ -494,16 +508,11 @@
       ]
     },
     "lomo": {
-      "mejor_precio": 23791.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 36061.12,
-      "variacion_pct": 2.9,
+      "mejor_precio": 25999.0,
+      "mejor_carniceria": "Cordiez",
+      "promedio": 37868.93,
+      "variacion_pct": 5.0,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 23791.0,
-          "url": "https://www.laanonima.com.ar/lomo-best-kg/art_2646365/"
-        },
         {
           "carniceria": "Cordiez",
           "precio_kg": 25999.0,
@@ -520,57 +529,42 @@
           "url": "supabase://carnes_precios.precio_local"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 27242.0,
-          "url": "https://www.laanonima.com.ar/lomo-e-v-estancias-la-kg/art_0351878/"
-        },
-        {
           "carniceria": "Secretos de Campo",
           "precio_kg": 29500.0,
           "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/WOHjxMPTClBPQyegX2uB"
         },
         {
-          "carniceria": "La Anónima",
-          "precio_kg": 30990.0,
-          "url": "https://www.laanonima.com.ar/lomo-best-kg/art_2646365/"
-        },
-        {
           "carniceria": "Cordiez",
           "precio_kg": 31999.0,
           "url": "https://www.cordiez.com.ar/lomo-especial-novara-x-kg/p"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 32500.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/lomo-de-novillito-envasado-al-vacio-x-1-kg-90390/p"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 33990.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/lomo-envasado-al-vacio-x-kg-279548/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 34599.0,
+          "url": "https://www.masonline.com.ar/lomo-de-novillito-x-800-gr/p"
         }
       ]
     },
     "matambre": {
       "mejor_precio": 14900.0,
       "mejor_carniceria": "El Origen",
-      "promedio": 19399.5,
-      "variacion_pct": 0.1,
+      "promedio": 20201.88,
+      "variacion_pct": 4.1,
       "precios": [
         {
           "carniceria": "El Origen",
           "precio_kg": 14900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/matambre"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 15590.0,
-          "url": "https://www.laanonima.com.ar/matambre-envasado-al-vacio-fb-meats-kg/art_2601114/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 15790.0,
-          "url": "https://www.laanonima.com.ar/matambre-envasado-al-vacio-best-kg/art_2362387/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 16390.0,
-          "url": "https://www.laanonima.com.ar/matambre-envasado-al-vacio-best-kg/art_2362387/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 16990.0,
-          "url": "https://www.laanonima.com.ar/matambre-e-v-estancias-la-kg/art_0359658/"
         },
         {
           "carniceria": "Vea",
@@ -586,39 +580,39 @@
           "carniceria": "Disco",
           "precio_kg": 17895.0,
           "url": "https://www.disco.com.ar/matambre-medio-novillito/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 17895.0,
+          "url": "https://www.disco.com.ar/matambre-novillito/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 17895.0,
+          "url": "https://www.disco.com.ar/matambre-5/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 17895.0,
+          "url": "https://www.jumbo.com.ar/matambre-medio-novillito/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 17895.0,
+          "url": "https://www.jumbo.com.ar/matambre-novillito/p"
         }
       ]
     },
     "nalga": {
-      "mejor_precio": 16286.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 22122.4,
-      "variacion_pct": 2.6,
+      "mejor_precio": 17990.0,
+      "mejor_carniceria": "Carrefour",
+      "promedio": 22984.8,
+      "variacion_pct": 8.6,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 16286.0,
-          "url": "https://www.laanonima.com.ar/nalga-s-tapa-feteada-e-v-best-kg/art_2410163/"
-        },
         {
           "carniceria": "Carrefour",
           "precio_kg": 17990.0,
           "url": "https://www.carrefour.com.ar/nalga-x-kg-743074/p"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 18190.0,
-          "url": "https://www.laanonima.com.ar/nalga-sin-tapa-feteada-fb-meats-kg/art_2780586/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18810.0,
-          "url": "https://www.laanonima.com.ar/nalga-s-tapa-feteada-e-v-estancias-la-kg/art_2326620/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18810.0,
-          "url": "https://www.laanonima.com.ar/nalga-s-tapa-estancias-la-kg/art_0358046/"
         },
         {
           "carniceria": "Josimar",
@@ -634,14 +628,34 @@
           "carniceria": "Día",
           "precio_kg": 21300.0,
           "url": "https://diaonline.supermercadosdia.com.ar/nalga-feteada-envasado-al-vacio-x-kg-90414/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21399.0,
+          "url": "https://www.masonline.com.ar/nalga-feteada-1kg/p"
+        },
+        {
+          "carniceria": "Cordiez",
+          "precio_kg": 21595.0,
+          "url": "https://www.cordiez.com.ar/nalga-especial-x-kg/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21699.0,
+          "url": "https://www.masonline.com.ar/nalga-feteada-de-novillito-x-600-gr-2/p"
+        },
+        {
+          "carniceria": "EQ Minorista 🏠",
+          "precio_kg": 22000.0,
+          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "osobuco": {
       "mejor_precio": 7990.0,
       "mejor_carniceria": "Josimar",
-      "promedio": 11825.09,
-      "variacion_pct": 0.7,
+      "promedio": 12717.93,
+      "variacion_pct": 7.6,
       "precios": [
         {
           "carniceria": "Josimar",
@@ -674,28 +688,23 @@
           "url": "https://diaonline.supermercadosdia.com.ar/osobuco-x-kg-90357/p"
         },
         {
-          "carniceria": "Secretos de Campo",
-          "precio_kg": 13500.0,
-          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/H90PZyPluukkgqZbffwQ"
+          "carniceria": "En Carne Propia",
+          "precio_kg": 12000.0,
+          "url": "https://encarnepropia.com.ar/tienda/oferta-osobuco-x-2kg/"
         },
         {
-          "carniceria": "La Cabaña",
-          "precio_kg": 14000.0,
-          "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/kgNqQCzrDB6ySgLv0iDk"
+          "carniceria": "En Carne Propia",
+          "precio_kg": 13500.0,
+          "url": "https://encarnepropia.com.ar/tienda/osobuco/"
         }
       ]
     },
     "paleta": {
-      "mejor_precio": 14033.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 17973.4,
-      "variacion_pct": 5.2,
+      "mejor_precio": 15499.0,
+      "mejor_carniceria": "Vea",
+      "promedio": 18082.7,
+      "variacion_pct": 3.4,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 14033.0,
-          "url": "https://www.laanonima.com.ar/carnaza-de-paleta-fraccionada-f-e-v-best-kg/art_2491096/"
-        },
         {
           "carniceria": "Vea",
           "precio_kg": 15499.0,
@@ -712,16 +721,6 @@
           "url": "https://www.josimar.com.ar/paleta-de-novillito-kg/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 16286.0,
-          "url": "https://www.laanonima.com.ar/carnaza-de-paleta-fraccionada-f-e-v-estancias-la-kg/art_2410217/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 16286.0,
-          "url": "https://www.laanonima.com.ar/carnaza-de-paleta-estancias-la-kg/art_1858671/"
-        },
-        {
           "carniceria": "Jumbo",
           "precio_kg": 16499.0,
           "url": "https://www.jumbo.com.ar/paleta-churrasco-novillito/p"
@@ -730,14 +729,29 @@
           "carniceria": "Jumbo",
           "precio_kg": 16499.0,
           "url": "https://www.jumbo.com.ar/paleta-trozo-novillito/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 16845.0,
+          "url": "https://www.disco.com.ar/paleta-churrasco-novillito/p"
+        },
+        {
+          "carniceria": "Vea",
+          "precio_kg": 16849.0,
+          "url": "https://www.vea.com.ar/paleta-americano-novillito/p"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 16900.0,
+          "url": "https://www.carrefour.com.ar/paleta-de-novillito-x-kg-662865/p"
         }
       ]
     },
     "peceto": {
       "mejor_precio": 16999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 25581.0,
-      "variacion_pct": 0.1,
+      "promedio": 24914.85,
+      "variacion_pct": -2.6,
       "precios": [
         {
           "carniceria": "Vea",
@@ -745,14 +759,29 @@
           "url": "https://www.vea.com.ar/peceto-novillito-3/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 17586.0,
-          "url": "https://www.laanonima.com.ar/peceto-feteado-e-v-best-kg/art_2410199/"
+          "carniceria": "Vea",
+          "precio_kg": 16999.0,
+          "url": "https://www.vea.com.ar/peceto-3/p"
         },
         {
           "carniceria": "Carrefour",
           "precio_kg": 18990.0,
           "url": "https://www.carrefour.com.ar/peceto-de-novillito-x-kg-662866/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 18999.0,
+          "url": "https://www.masonline.com.ar/peceto-feteado-de-novillito-x-600-gr-4/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 19999.0,
+          "url": "https://www.disco.com.ar/peceto-3/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 19999.0,
+          "url": "https://www.jumbo.com.ar/peceto-3/p"
         },
         {
           "carniceria": "Cordiez",
@@ -763,39 +792,19 @@
           "carniceria": "EQ Minorista 🏠",
           "precio_kg": 22000.0,
           "url": "supabase://carnes_precios.precio_local"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 22790.0,
-          "url": "https://www.laanonima.com.ar/peceto-e-v-estancias-la-kg/art_0351842/"
-        },
-        {
-          "carniceria": "Secretos de Campo",
-          "precio_kg": 23800.0,
-          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/6777aXcjiKtgkZwm7wxs"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 23900.0,
-          "url": "https://www.carrefour.com.ar/peceto-feteado-de-novillito-x-kg-678567/p"
         }
       ]
     },
     "picada_comun": {
       "mejor_precio": 6499.0,
       "mejor_carniceria": "Vea",
-      "promedio": 12944.27,
-      "variacion_pct": 14.6,
+      "promedio": 11529.65,
+      "variacion_pct": -6.3,
       "precios": [
         {
           "carniceria": "Vea",
           "precio_kg": 6499.0,
           "url": "https://www.vea.com.ar/picada-comun-novillito/p"
-        },
-        {
-          "carniceria": "Vea",
-          "precio_kg": 6499.0,
-          "url": "https://www.vea.com.ar/carne-vacuna-picada-comun-2/p"
         },
         {
           "carniceria": "Disco",
@@ -813,6 +822,16 @@
           "url": "https://carnicerias-la-cabana.pedix.app/categoria/490uz3iuwt9zPr8ZuBFr/producto/N4HyWqEb7clUa3Qkjv7J"
         },
         {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 10900.0,
+          "url": "https://encarnepropia.com.ar/tienda/molida-comun-x-2kg/"
+        },
+        {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 11500.0,
+          "url": "https://encarnepropia.com.ar/tienda/molida-comun-x-kg/"
+        },
+        {
           "carniceria": "Secretos de Campo",
           "precio_kg": 11999.5,
           "url": "https://secretos-de-campo.pedix.app/categoria/EdpV3Z8YiO5oXp1cMuk6/producto/WCFTw83ddOiLG7ormsSJ"
@@ -821,19 +840,14 @@
           "carniceria": "La Cabaña",
           "precio_kg": 12000.0,
           "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/x0PyieCOE6GORDSKo1SB"
-        },
-        {
-          "carniceria": "Secretos de Campo",
-          "precio_kg": 14500.0,
-          "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/wsdGKjLhauu7eFetxNCk"
         }
       ]
     },
     "picada_especial": {
       "mejor_precio": 10999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 17441.0,
-      "variacion_pct": 1.8,
+      "promedio": 17123.85,
+      "variacion_pct": -1.8,
       "precios": [
         {
           "carniceria": "Vea",
@@ -861,38 +875,28 @@
           "url": "https://www.josimar.com.ar/carne-picada-especial-de-novillito-kg/p"
         },
         {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 15200.0,
+          "url": "https://encarnepropia.com.ar/tienda/oferta-molida-especial-x-2kg/"
+        },
+        {
           "carniceria": "ChangoMás",
           "precio_kg": 15799.0,
           "url": "https://www.masonline.com.ar/picada-especial-atm-x-600-gr-3/p"
         },
         {
-          "carniceria": "Carrefour",
-          "precio_kg": 16900.0,
-          "url": "https://www.carrefour.com.ar/picada-tartare-de-novillito-x-kg-678598/p"
-        },
-        {
-          "carniceria": "La Cabaña",
-          "precio_kg": 17000.0,
-          "url": "https://carnicerias-la-cabana.pedix.app/categoria/iSIEZeLGxZmauy89W7Bb/producto/4G9zmVp289m06Ii3vHqM"
+          "carniceria": "En Carne Propia",
+          "precio_kg": 16000.0,
+          "url": "https://encarnepropia.com.ar/tienda/molida-especial-x-kg/"
         }
       ]
     },
     "roast_beef": {
-      "mejor_precio": 13914.0,
-      "mejor_carniceria": "La Anónima Córdoba",
-      "promedio": 17254.48,
-      "variacion_pct": 2.8,
+      "mejor_precio": 13990.0,
+      "mejor_carniceria": "Carrefour",
+      "promedio": 17287.23,
+      "variacion_pct": 0.2,
       "precios": [
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 13914.0,
-          "url": "https://www.laanonima.com.ar/roast-beef-fraccionado-f-e-v-best-kg/art_2491138/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 13914.0,
-          "url": "https://www.laanonima.com.ar/roast-beef-aguja-s-h-best-kg/art_0357110/"
-        },
         {
           "carniceria": "Carrefour",
           "precio_kg": 13990.0,
@@ -922,24 +926,29 @@
           "carniceria": "Carrefour",
           "precio_kg": 15900.0,
           "url": "https://www.carrefour.com.ar/roast-beef-de-novillito-x-kg-662867/p"
+        },
+        {
+          "carniceria": "Disco",
+          "precio_kg": 16069.0,
+          "url": "https://www.disco.com.ar/roast-beef-churrasco-novillito/p"
+        },
+        {
+          "carniceria": "EQ Minorista 🏠",
+          "precio_kg": 18000.0,
+          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "tapa_asado": {
       "mejor_precio": 13490.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 17687.0,
-      "variacion_pct": 2.5,
+      "promedio": 17991.28,
+      "variacion_pct": 1.7,
       "precios": [
         {
           "carniceria": "Carrefour",
           "precio_kg": 13490.0,
           "url": "https://www.carrefour.com.ar/tapa-de-asado-de-novillo-x-kg-57088/p"
-        },
-        {
-          "carniceria": "Disco",
-          "precio_kg": 13999.0,
-          "url": "https://www.disco.com.ar/tapa-de-asado/p"
         },
         {
           "carniceria": "ChangoMás",
@@ -957,27 +966,32 @@
           "url": "https://www.carrefour.com.ar/tapa-de-asado-de-novillito-x-kg-680559/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 14990.0,
-          "url": "https://www.laanonima.com.ar/tapa-de-asado-best-kg/art_2267974/"
-        },
-        {
           "carniceria": "Vea",
           "precio_kg": 14999.0,
           "url": "https://www.vea.com.ar/tapa-de-asado-novillito/p"
         },
         {
-          "carniceria": "La Anónima",
-          "precio_kg": 15090.0,
-          "url": "https://www.laanonima.com.ar/tapa-de-asado-envasado-al-vacio-fb-meats-kg/art_2601199/"
+          "carniceria": "Disco",
+          "precio_kg": 15999.0,
+          "url": "https://www.disco.com.ar/tapa-de-asado-novillito/p"
+        },
+        {
+          "carniceria": "Jumbo",
+          "precio_kg": 15999.0,
+          "url": "https://www.jumbo.com.ar/tapa-de-asado-novillito/p"
+        },
+        {
+          "carniceria": "El Origen",
+          "precio_kg": 17900.0,
+          "url": "https://carniceriaelorigen.com/cortes-vacunos/tapa-de-asado-entera"
         }
       ]
     },
     "tapa_cuadril": {
       "mejor_precio": 16990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 26212.28,
-      "variacion_pct": -3.8,
+      "promedio": 27525.13,
+      "variacion_pct": 5.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -985,24 +999,9 @@
           "url": "https://www.carrefour.com.ar/tapa-de-cuadril-de-novillito-x-kg-678568/p"
         },
         {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 17187.0,
-          "url": "https://www.laanonima.com.ar/tapa-de-cuadril-best-kg/art_0650845/"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 19677.0,
-          "url": "https://www.laanonima.com.ar/tapa-de-cuadril-estancias-la-anonima-kg/art_0646969/"
-        },
-        {
           "carniceria": "Secretos de Campo",
           "precio_kg": 22500.0,
           "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/syGL6ll6X9FKBYGfuEV7"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 22610.0,
-          "url": "https://www.laanonima.com.ar/tapa-de-cuadril-best-kg/art_0650845/"
         },
         {
           "carniceria": "La Cabaña",
@@ -1018,14 +1017,29 @@
           "carniceria": "El Origen",
           "precio_kg": 24900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/picana"
+        },
+        {
+          "carniceria": "Cordiez",
+          "precio_kg": 24999.0,
+          "url": "https://www.cordiez.com.ar/tapa-de-cuadril-especial-x-kg/p"
+        },
+        {
+          "carniceria": "EQ Minorista 🏠",
+          "precio_kg": 25000.0,
+          "url": "supabase://carnes_precios.precio_local"
+        },
+        {
+          "carniceria": "EQ Minorista 🏠",
+          "precio_kg": 25000.0,
+          "url": "supabase://carnes_precios.precio_local"
         }
       ]
     },
     "tapa_nalga": {
       "mejor_precio": 15490.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 18517.6,
-      "variacion_pct": 1.1,
+      "promedio": 18641.5,
+      "variacion_pct": 0.7,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -1072,8 +1086,8 @@
     "tortuguita": {
       "mejor_precio": 15490.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 18059.62,
-      "variacion_pct": 2.9,
+      "promedio": 17964.11,
+      "variacion_pct": -0.5,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -1096,6 +1110,11 @@
           "url": "https://www.masonline.com.ar/tortuguita-de-novillo-600-g/p"
         },
         {
+          "carniceria": "En Carne Propia",
+          "precio_kg": 17200.0,
+          "url": "https://encarnepropia.com.ar/tienda/tortuguita/"
+        },
+        {
           "carniceria": "EQ Minorista 🏠",
           "precio_kg": 17500.0,
           "url": "supabase://carnes_precios.precio_local"
@@ -1109,39 +1128,19 @@
           "carniceria": "Cordiez",
           "precio_kg": 19999.0,
           "url": "https://www.cordiez.com.ar/tortuguita-especial-novara-x-kg/p"
-        },
-        {
-          "carniceria": "Cordiez",
-          "precio_kg": 21999.0,
-          "url": "https://www.cordiez.com.ar/tortuguita-especial-x-kg/p"
         }
       ]
     },
     "vacio": {
-      "mejor_precio": 17390.0,
-      "mejor_carniceria": "La Anónima",
-      "promedio": 24553.84,
-      "variacion_pct": -1.5,
+      "mejor_precio": 17999.0,
+      "mejor_carniceria": "Jumbo",
+      "promedio": 24895.46,
+      "variacion_pct": 1.4,
       "precios": [
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 17390.0,
-          "url": "https://www.laanonima.com.ar/vacio-envasado-al-vacio-fb-meats-kg/art_2601175/"
-        },
         {
           "carniceria": "Jumbo",
           "precio_kg": 17999.0,
           "url": "https://www.jumbo.com.ar/vacio-5/p"
-        },
-        {
-          "carniceria": "La Anónima Córdoba",
-          "precio_kg": 18190.0,
-          "url": "https://www.laanonima.com.ar/vacio-e-v-best-kg/art_2267986/"
-        },
-        {
-          "carniceria": "La Anónima",
-          "precio_kg": 18990.0,
-          "url": "https://www.laanonima.com.ar/vacio-e-v-best-kg/art_2267986/"
         },
         {
           "carniceria": "Vea",
@@ -1154,14 +1153,29 @@
           "url": "https://www.vea.com.ar/vacio-medio-envasado-al-vacio-la-hacienda-2/p"
         },
         {
-          "carniceria": "La Anónima",
-          "precio_kg": 19590.0,
-          "url": "https://www.laanonima.com.ar/vacio-e-v-estancias-la-kg/art_0351805/"
-        },
-        {
           "carniceria": "Carrefour",
           "precio_kg": 19600.0,
           "url": "https://www.carrefour.com.ar/vacio-de-novillo-x-kg-13767/p"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 19900.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/vacio-envasado-al-vacio-x-kg-279533/p"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 19990.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/vacio-de-novillo-x-kg-162846/p"
+        },
+        {
+          "carniceria": "Carrefour",
+          "precio_kg": 20900.0,
+          "url": "https://www.carrefour.com.ar/vacio-de-novillito-x-kg-627286/p"
+        },
+        {
+          "carniceria": "ChangoMás",
+          "precio_kg": 21199.0,
+          "url": "https://www.masonline.com.ar/vacio-de-novillito-x-800-gr/p"
         }
       ]
     }
