@@ -1,7 +1,7 @@
 {
-  "ultima_corrida": "2027-01-01",
-  "anterior": "2026-12-31",
-  "generado": "2027-01-01T12:06:27.889068+00:00",
+  "ultima_corrida": "2027-01-02",
+  "anterior": "2027-01-01",
+  "generado": "2027-01-02T12:06:35.692624+00:00",
   "carnicerias": [
     "Carrefour",
     "ChangoMás",
@@ -65,8 +65,8 @@
     "asado": {
       "mejor_precio": 12990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 24479.23,
-      "variacion_pct": 3.7,
+      "promedio": 24306.4,
+      "variacion_pct": 2.8,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -114,7 +114,7 @@
       "mejor_precio": 15900.0,
       "mejor_carniceria": "Carrefour",
       "promedio": 33205.83,
-      "variacion_pct": -1.5,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -162,7 +162,7 @@
       "mejor_precio": 17400.0,
       "mejor_carniceria": "Carrefour",
       "promedio": 29462.91,
-      "variacion_pct": -0.3,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -245,11 +245,16 @@
       ]
     },
     "bola_lomo": {
-      "mejor_precio": 17000.0,
-      "mejor_carniceria": "En Carne Propia",
-      "promedio": 20188.6,
-      "variacion_pct": 1.0,
+      "mejor_precio": 16990.0,
+      "mejor_carniceria": "Josimar",
+      "promedio": 19988.6,
+      "variacion_pct": -1.0,
       "precios": [
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 16990.0,
+          "url": "https://www.josimar.com.ar/bola-de-lomo-de-novillito-kg/p"
+        },
         {
           "carniceria": "En Carne Propia",
           "precio_kg": 17000.0,
@@ -259,11 +264,6 @@
           "carniceria": "El Origen",
           "precio_kg": 17900.0,
           "url": "https://carniceriaelorigen.com/cortes-vacunos/bola-de-lomo-feteada"
-        },
-        {
-          "carniceria": "Josimar",
-          "precio_kg": 18990.0,
-          "url": "https://www.josimar.com.ar/bola-de-lomo-de-novillito-kg/p"
         },
         {
           "carniceria": "EQ Minorista 🏠",
@@ -392,7 +392,7 @@
       "mejor_precio": 14000.0,
       "mejor_carniceria": "Carrefour",
       "promedio": 33696.09,
-      "variacion_pct": -2.5,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -440,7 +440,7 @@
       "mejor_precio": 7905.0,
       "mejor_carniceria": "Vea",
       "promedio": 14918.2,
-      "variacion_pct": 3.2,
+      "variacion_pct": 0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -606,13 +606,18 @@
     "nalga": {
       "mejor_precio": 17990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 23278.4,
-      "variacion_pct": 7.4,
+      "promedio": 23145.07,
+      "variacion_pct": 5.4,
       "precios": [
         {
           "carniceria": "Carrefour",
           "precio_kg": 17990.0,
           "url": "https://www.carrefour.com.ar/nalga-x-kg-743074/p"
+        },
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 19990.0,
+          "url": "https://www.josimar.com.ar/nalga-de-novillito-kg/p"
         },
         {
           "carniceria": "Carrefour",
@@ -635,11 +640,6 @@
           "url": "https://www.masonline.com.ar/nalga-feteada-de-novillito-x-600-gr-2/p"
         },
         {
-          "carniceria": "Josimar",
-          "precio_kg": 21990.0,
-          "url": "https://www.josimar.com.ar/nalga-de-novillito-kg/p"
-        },
-        {
           "carniceria": "EQ Minorista 🏠",
           "precio_kg": 22000.0,
           "url": "supabase://carnes_precios.precio_local"
@@ -652,11 +652,16 @@
       ]
     },
     "osobuco": {
-      "mejor_precio": 7999.0,
-      "mejor_carniceria": "Disco",
-      "promedio": 12932.21,
-      "variacion_pct": 1.7,
+      "mejor_precio": 7990.0,
+      "mejor_carniceria": "Josimar",
+      "promedio": 12717.93,
+      "variacion_pct": -1.7,
       "precios": [
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 7990.0,
+          "url": "https://www.josimar.com.ar/osobuco-de-novillito-kg/p"
+        },
         {
           "carniceria": "Disco",
           "precio_kg": 7999.0,
@@ -671,11 +676,6 @@
           "carniceria": "Jumbo",
           "precio_kg": 9999.0,
           "url": "https://www.jumbo.com.ar/osobuco-novillito/p"
-        },
-        {
-          "carniceria": "Josimar",
-          "precio_kg": 10990.0,
-          "url": "https://www.josimar.com.ar/osobuco-de-novillito-kg/p"
         },
         {
           "carniceria": "Carrefour",
@@ -700,11 +700,21 @@
       ]
     },
     "paleta": {
-      "mejor_precio": 15499.0,
-      "mejor_carniceria": "Vea",
-      "promedio": 18030.28,
-      "variacion_pct": 2.8,
+      "mejor_precio": 14990.0,
+      "mejor_carniceria": "Día",
+      "promedio": 17564.63,
+      "variacion_pct": 1.1,
       "precios": [
+        {
+          "carniceria": "Día",
+          "precio_kg": 14990.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/paleta-en-churrasco-envasado-al-vacio-x-kg-279514/p"
+        },
+        {
+          "carniceria": "Día",
+          "precio_kg": 14990.0,
+          "url": "https://diaonline.supermercadosdia.com.ar/paleta-de-novillo-en-churrasco-x-kg-162840/p"
+        },
         {
           "carniceria": "Vea",
           "precio_kg": 15499.0,
@@ -714,6 +724,11 @@
           "carniceria": "Carrefour",
           "precio_kg": 15690.0,
           "url": "https://www.carrefour.com.ar/paleta-de-novillo-x-kg-662849/p"
+        },
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 15990.0,
+          "url": "https://www.josimar.com.ar/paleta-de-novillito-kg/p"
         },
         {
           "carniceria": "Jumbo",
@@ -729,21 +744,6 @@
           "carniceria": "Vea",
           "precio_kg": 16849.0,
           "url": "https://www.vea.com.ar/paleta-americano-novillito/p"
-        },
-        {
-          "carniceria": "Carrefour",
-          "precio_kg": 16900.0,
-          "url": "https://www.carrefour.com.ar/paleta-de-novillito-x-kg-662865/p"
-        },
-        {
-          "carniceria": "Josimar",
-          "precio_kg": 16990.0,
-          "url": "https://www.josimar.com.ar/paleta-de-novillito-kg/p"
-        },
-        {
-          "carniceria": "En Carne Propia",
-          "precio_kg": 17000.0,
-          "url": "https://encarnepropia.com.ar/tienda/paleta/"
         }
       ]
     },
@@ -751,7 +751,7 @@
       "mejor_precio": 16999.0,
       "mejor_carniceria": "Vea",
       "promedio": 25136.85,
-      "variacion_pct": 0.9,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Vea",
@@ -846,8 +846,8 @@
     "picada_especial": {
       "mejor_precio": 10999.0,
       "mejor_carniceria": "Vea",
-      "promedio": 17162.0,
-      "variacion_pct": 0.2,
+      "promedio": 17109.37,
+      "variacion_pct": -0.3,
       "precios": [
         {
           "carniceria": "Vea",
@@ -871,7 +871,7 @@
         },
         {
           "carniceria": "Josimar",
-          "precio_kg": 13990.0,
+          "precio_kg": 12990.0,
           "url": "https://www.josimar.com.ar/carne-picada-especial-de-novillito-kg/p"
         },
         {
@@ -894,8 +894,8 @@
     "roast_beef": {
       "mejor_precio": 13990.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 17364.15,
-      "variacion_pct": 0.4,
+      "promedio": 17287.23,
+      "variacion_pct": -0.4,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -906,6 +906,11 @@
           "carniceria": "Vea",
           "precio_kg": 14499.0,
           "url": "https://www.vea.com.ar/roast-beef-churrasco-novillito/p"
+        },
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 14990.0,
+          "url": "https://www.josimar.com.ar/roast-beef-de-novillito-kg/p"
         },
         {
           "carniceria": "Jumbo",
@@ -923,11 +928,6 @@
           "url": "https://www.carrefour.com.ar/roast-beef-de-novillito-x-kg-662867/p"
         },
         {
-          "carniceria": "Josimar",
-          "precio_kg": 15990.0,
-          "url": "https://www.josimar.com.ar/roast-beef-de-novillito-kg/p"
-        },
-        {
           "carniceria": "Disco",
           "precio_kg": 16069.0,
           "url": "https://www.disco.com.ar/roast-beef-churrasco-novillito/p"
@@ -943,7 +943,7 @@
       "mejor_precio": 13490.0,
       "mejor_carniceria": "Carrefour",
       "promedio": 18991.41,
-      "variacion_pct": 5.6,
+      "variacion_pct": -0.0,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -1086,8 +1086,8 @@
     "tortuguita": {
       "mejor_precio": 15490.0,
       "mejor_carniceria": "Carrefour",
-      "promedio": 18075.22,
-      "variacion_pct": 0.6,
+      "promedio": 17964.11,
+      "variacion_pct": -0.6,
       "precios": [
         {
           "carniceria": "Carrefour",
@@ -1098,6 +1098,11 @@
           "carniceria": "Día",
           "precio_kg": 16000.0,
           "url": "https://diaonline.supermercadosdia.com.ar/tortuguita-x-kg-163845/p"
+        },
+        {
+          "carniceria": "Josimar",
+          "precio_kg": 16990.0,
+          "url": "https://www.josimar.com.ar/tortuguita-de-novillito-kg/p"
         },
         {
           "carniceria": "ChangoMás",
@@ -1115,11 +1120,6 @@
           "url": "supabase://carnes_precios.precio_local"
         },
         {
-          "carniceria": "Josimar",
-          "precio_kg": 17990.0,
-          "url": "https://www.josimar.com.ar/tortuguita-de-novillito-kg/p"
-        },
-        {
           "carniceria": "Secretos de Campo",
           "precio_kg": 19300.0,
           "url": "https://secretos-de-campo.pedix.app/categoria/5LxFogb1a3xkW59DKJHX/producto/N7RAZsjW8TToGeIcJl2M"
@@ -1134,8 +1134,8 @@
     "vacio": {
       "mejor_precio": 17999.0,
       "mejor_carniceria": "Jumbo",
-      "promedio": 25569.57,
-      "variacion_pct": 2.7,
+      "promedio": 25386.96,
+      "variacion_pct": -0.7,
       "precios": [
         {
           "carniceria": "Jumbo",
